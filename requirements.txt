@@ -1,0 +1,9 @@
+selenium
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+webdriver-manager
+mitmproxy
+jupyter

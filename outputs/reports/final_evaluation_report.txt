@@ -1,0 +1,15 @@
+Final Evaluation Summary
+========================
+
+              experiment  accuracy  roc_auc                                                                                                                                notes
+Concept Drift Evaluation       1.0      1.0                                                                                                  Early batch train / late batch test
+     Tuned Random Forest       NaN      NaN {'classifier__max_depth': 5, 'classifier__min_samples_leaf': 1, 'classifier__min_samples_split': 2, 'classifier__n_estimators': 100}
+
+Top 5 Features
+--------------
+                                        feature  importance
+                            network_event_count    0.251389
+                          script_response_count    0.107291
+                           page_title_Wikipedia    0.073513
+page_title_Canvas Fingerprinting - BrowserLeaks    0.067534
+            url_https://browserleaks.com/canvas    0.065587

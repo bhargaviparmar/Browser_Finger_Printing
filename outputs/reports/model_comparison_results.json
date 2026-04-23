@@ -1,0 +1,26 @@
+[
+    {
+        "model": "Logistic Regression",
+        "accuracy_mean": 0.8333333333333334,
+        "precision_mean": 0.8333333333333334,
+        "recall_mean": 1.0,
+        "f1_mean": 0.8888888888888888,
+        "roc_auc_mean": NaN
+    },
+    {
+        "model": "Random Forest",
+        "accuracy_mean": 0.6666666666666666,
+        "precision_mean": 0.6666666666666666,
+        "recall_mean": 1.0,
+        "f1_mean": 0.7777777777777777,
+        "roc_auc_mean": NaN
+    },
+    {
+        "model": "Gradient Boosting",
+        "accuracy_mean": 0.6666666666666666,
+        "precision_mean": 0.6666666666666666,
+        "recall_mean": 1.0,
+        "f1_mean": 0.7777777777777777,
+        "roc_auc_mean": NaN
+    }
+]

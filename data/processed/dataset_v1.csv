@@ -1,0 +1,19 @@
+timestamp,url,page_title,language,hardware_concurrency,device_memory,screen_width,screen_height,plugins_length,mime_types_length,touch_points,webdriver_flag,webgl_vendor,webgl_renderer,network_event_count,script_response_count,label
+2026-04-22T03:37:42.450411+00:00,https://www.python.org/,Welcome to Python.org,en-US,4,4,1920,922,5,2,0,1,,,224,10,0
+2026-04-22T03:36:51.048895+00:00,https://browserleaks.com/canvas,Canvas Fingerprinting - BrowserLeaks,en-US,4,4,1920,922,5,2,0,1,,,108,2,1
+2026-04-22T03:37:00.290395+00:00,https://browserleaks.com/webgl,WebGL Browser Report - WebGL Fingerprinting - BrowserLeaks,en-US,4,4,1920,922,5,2,0,1,,,85,2,1
+2026-04-22T04:04:55.793526+00:00,https://www.wikipedia.org/,Wikipedia,en-US,4,4,1920,922,5,2,0,1,,,51,2,0
+2026-04-22T03:51:46.556141+00:00,https://browserleaks.com/webgl,WebGL Browser Report - WebGL Fingerprinting - BrowserLeaks,en-US,4,4,1920,922,5,2,0,1,,,85,2,1
+2026-04-22T03:51:37.281942+00:00,https://browserleaks.com/canvas,Canvas Fingerprinting - BrowserLeaks,en-US,4,4,1920,922,5,2,0,1,,,111,2,1
+2026-04-22T03:52:14.623741+00:00,https://www.wikipedia.org/,Wikipedia,en-US,4,4,1920,922,5,2,0,1,,,52,2,0
+2026-04-22T04:04:46.657696+00:00,https://browserleaks.com/webgl,WebGL Browser Report - WebGL Fingerprinting - BrowserLeaks,en-US,4,4,1920,922,5,2,0,1,,,85,2,1
+2026-04-22T04:05:15.345217+00:00,https://www.python.org/,Welcome to Python.org,en-US,4,4,1920,922,5,2,0,1,,,236,10,0
+2026-04-22T03:51:56.711079+00:00,https://coveryourtracks.eff.org/,Cover Your Tracks,en-US,4,4,1920,922,5,2,0,1,,,215,3,1
+2026-04-22T03:52:23.747797+00:00,https://www.python.org/,Welcome to Python.org,en-US,4,4,1920,922,5,2,0,1,,,234,10,0
+2026-04-22T03:37:10.308499+00:00,https://coveryourtracks.eff.org/,Cover Your Tracks,en-US,4,4,1920,922,5,2,0,1,,,220,3,1
+2026-04-22T04:05:06.187222+00:00,https://coveryourtracks.eff.org/,Cover Your Tracks,en-US,4,4,1920,922,5,2,0,1,,,211,3,1
+2026-04-22T03:52:05.553248+00:00,https://example.com/,Example Domain,en-US,4,4,1920,922,5,2,0,1,,,14,0,0
+2026-04-22T03:37:28.549553+00:00,https://www.wikipedia.org/,Wikipedia,en-US,4,4,1920,922,5,2,0,1,,,52,2,0
+2026-04-22T04:04:28.544600+00:00,https://browserleaks.com/canvas,Canvas Fingerprinting - BrowserLeaks,en-US,4,4,1920,922,5,2,0,1,,,108,2,1
+2026-04-22T03:37:19.207644+00:00,https://example.com/,Example Domain,en-US,4,4,1920,922,5,2,0,1,,,14,0,0
+2026-04-22T04:04:37.402606+00:00,https://example.com/,Example Domain,en-US,4,4,1920,922,5,2,0,1,,,14,0,0

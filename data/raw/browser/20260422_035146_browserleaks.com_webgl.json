@@ -1,0 +1,2417 @@
+{
+    "timestamp": "2026-04-22T03:51:46.556141+00:00",
+    "url": "https://browserleaks.com/webgl",
+    "page_title": "WebGL Browser Report - WebGL Fingerprinting - BrowserLeaks",
+    "fingerprint_signals": {
+        "colorDepth": 24,
+        "cookieEnabled": true,
+        "deviceMemory": 4,
+        "doNotTrack": null,
+        "hardwareConcurrency": 4,
+        "language": "en-US",
+        "languages": [
+            "en-US",
+            "en"
+        ],
+        "mimeTypesLength": 2,
+        "pixelDepth": 24,
+        "platform": "Linux x86_64",
+        "pluginsLength": 5,
+        "screenHeight": 922,
+        "screenWidth": 1920,
+        "timezone": "America/New_York",
+        "touchPoints": 0,
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+        "webdriver": true
+    },
+    "canvas_fingerprint": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAACWCAYAAABkW7XSAAAQAElEQVR4AeyaCZxU1ZXG/7cbGnTEsAhicAlhMxkEzOioIBAWNf5c4jJumWgQaLohEkUzCYKJy6hxIRCJQncDSmJm4hJ0HBJRVAzLRI0RRx3ZZB0BZdE2GBBZ+ubeV1RBYzfdXdXd9d6r71H3Lfeee+45/0N9v/deVx7aREAERCAiBCRYESmUwhQBEQAJlv4XiIAIRIaABCsypco8UHkQgagTkGBFvYKKXwRyiIAEK4eKrVRFIOoEJFhRr6DiF4GqCMS0T4IV08IqLRGIIwEJVhyrqpxEIKYEJFgxLazSEoE4Eqi1YNkR2JxpEcg1jv8ZlZMI1ESg1oJVkyONi4AIiEBDE5BgNTRh+RcBEag3AhKsekMpR9EkoKijRECCFaVqKVYRyHECaQlWGzuR2zk/59BZaxhpv4PP/2x7faPnf4ktZpAd0+jrakERCAuBtAQrLME3dhyL6EyJ6U8RC7iPpxp7+dqtV1gymhGlj9bOuA5WhaWbGTrlq3WYIVMRqHcCGQpWvccTaocbzZeC+MbwEr3M+4R0O6Xe4xo2/QQMbevdrxyKQB0JpC1YTWwFv7QD+IYdz5H2AS6yI9liW6SWP8r+nMkM5AZ7OUfYyZRzeDD2jO1JL27hMPsgx3IPV9nhbLJH4rcrbCED7I3+NNW62Tvwj2CpDndyOSP4lv2BO4NnbXf6c1OwRmfu5GqG8gEJYfEGO21Thrh/Hey9+DVP5WZeYf+Ngo/xaO5nEZ3pwU8Zba+kqu1mLuZKCoOhdmYC/pHwDeu/x6U8Yf+J3vwoiOFY7uHH9hL22kOjbWcnMNEOxufckl/Q0/6E6ZzJetuKgdwY+DrR3s7j1EF/CksWYMw1wHfdXZZ17RvuHHc8nsLSF1zb5tpHjCiZw7UPHyBA1lBYciOFpW+5sR2uLXbn93LZE/kUlQwif+/awE+T/FUUlswOzrUTgSwQOPS36hABTTd9mMvXGc8cxvCi23dntLkyNaMZeyizfdlumvGUKaGF3cnz9h+5mJHuS/oXPnBf8FmU8ifTiXMZHcwbzFJeoyPJL/tmWrDOtA7Gltujg6PfLbSdOZsleME4n+sYZJe5mbfykP0tK21bvmeHeLOgXcYInnPrPkkZaxnHmaxy9mNYbY/Cb83sHrbbZoyzF/FDO5fRvOy7v9B+xtM8xrSgf7P9IXPNAzRlb3B9tzmXn/M7NvIj7rCz3flZePEJBqvZ+bkTzWC+aVa4WMZzLv9HIVdzsSmm2M5ntRlPb7OaYfYaPrXNqdU2rbgflted7W8oKzKuLebqX/8D2NcwNKci/yQw3qaAJrvnc9ttifqPKLvBjY9zbSK7C07A2sl40WtVPpbS4pfc+fmuwZ69nZhWfEFwrp0IZIFA4j9sGgsfZncz2zzEpWYxt5vZjDLz+S968jlNSG4F7GEaj3I2S2hiKrjFXEh/VnCzeY6WZgensYb7mMWb5nj+bL/COWYJn5kC3qYDfptPV06x6+jF+yw0XfDbCns0H7pHM+9zoelMc3YznjkcZ8o5x7zL73mQsTzvTQNB+73pwWQeo7dZxdFmGxPtkxzDX5lozgps/M6L6k28wDXmVbqaTb6rTu18+w5nsJojzU6Gmv9hIMt4jFNq9NHZbmEk82lttvNvzA3sT7druNy8QTs+5Qd2Hj62pbQPxtLaNd8xEmtas6fJFcwYvo5pI94l3w5zvk5kfftL3NHpme3vbN50AvcrHhm6hWkjZ1KR7/v+EIwndtqLQNYJpC1YA83ySsGfZtfwOU1ZT6tUvxek1IU7edd+mf7mPXe2/9OPxPUSjuF4PqYTW1hoEuLkBasPqzjdrGGh7RxM+qPpSlv7Kd3NRgaxjF00wT+OTbKDedseSxuznYFmWWC70AlaHhVcxFskN2Msfs3X7QnJruDYm9XBMbn7xB5Osn1mmya7qzyeTOX3WV3NZhd128DW3x19coCvoHPfzgvxvlN83P68K/sFsw1/811sMfsftYMOvxvySHOGPNIy1Xxf1e1MsK/z8LCNqeGSkWsxdg155p+DPmOed9cD3ePeU4wo/Z5rxzhxW+nE7X+Dce1EICQE0hasVnZ7pRRasSO4/si6J5DgDFqaz0hu/ovr754Ontdmn59NJN5jDbTL+BOdgmkL6EJ/VtCX93jFJN47LbBd8Hdi3uAkNvCGuYseZgNjuZie5id0snfyCgnbjbSkgjyamYcwlKbaTNObD/gSB26t2J+Pfy/Wykwi2Yr47oGmXzhvaRK5JwdasJOPSXAYzA0pP97fWtqQ3A4zu5OnqWMBicfMVEd1JwW77qBgV3mqFZYNrcb0GIzp40TIVmo4oNZ+OZhTVjQVzIUYDgNmAhspLP0jw6Ynnsddhz4iEAYCaQtWuUl8IZNJlJN4qd6ayl/e5HgLs9NZ7OLgeR/t89PebAtMB7OUV21HvMAtte3py0q+aVewirZs5Qhe5Gt4m8DY7Xqynmk8ylZuYhYleOH8th3FTtuUdnZbsOaLTOLg9hvzsJtd9ecMs5oFdkKqjefZqg339ZbbRO77LvHXPg5/Xcp/pPx4n1/hI9+decurmEJFXr9Us6bqxzdjtmDtq+4OavAXms2/LxVIWdEfKCs+1/lr7+y/7/pPJG/Pr9xRnxwkENaU0xYsf/dzYFLvmA4U2D0cZz4+sLvS+dfZyCISd0/JgXm2W3Da064PjoNYxjrTht+aU/F3UF7ompvdnGzf51F7OpvMkZxj3w1s59uuzLHdg3Nvdwlvcr+ZhX+E2mBa4u+8dlDA1+yHeL/J1tFuDfwFE6vYebHpa94j2bqZTVVY7e9aaLrsv3Bnb5sOdGKLO4Ne5v2UH++P+tr8Y930woXsb1UHae3bGNpQWjQveIHuX6L7VpH3IXkVS4NwCqcOYdjUBMjphZuYVjwFbKmb1zMY104EQkIgbcHaRAsupYj3aMc8eyIz7Rl4wfB/Hawutzvtf/My3Zhgz6Lc3ftMpT+j+A4DWI7/YuM2/y7nZPv/3GvPoa9Z6XoSnzNZyQMMpLvdQPJuzL/P8jGU2H7BTyr8o+C/cx5d2IQXjLNZgm/e5jU6spUjeNAO4FTGMc/FkfCc+X627cFPuZAP7ZHMsH3cHxA6chWvZ+44HQ8G91LQnkZh2WCKp7ajScX9zs3h7hFvmnsk7MTQKd0oLHF9doH7q99xbgxM3jXk5T3t5lzIyCmtKCq5AGOGYEn8JWBv/nL81iT/SufjNH+qJgLZIJCWYO01eYzhJfz7If87qYsYyelmNb80jx0yB/9XvMXcxWKOpyN3cw/f4l9YzBOUVZo30CxntWmLF6nkQB+zCn/n5ceSfbfYZxnOIq7nCtqZCVxlh+PvnubZSUkT5jCZf+XP+N+DdeZOnqEnk3iCb5u3UjaZnkw0TzrR7kYncxe3mgu40byIjytTv2nNN7YUayzGwanI68XUUeXsaubvnraCnUN+/jwMX8XmncfDo1YHa1TkXeXsV7r2DHvzNmO52z0WzmR3s+uC8RnDV7qjfzy8zfXf4871EYGsEMhLZ9VPuIGxPMfTTKXCFLPNXM8sSjmKv5HcNpgf8zNnkbxOHnuynv80M/A+1nEzM8yvOXAebpvA77AUcRlvuKvEx5/7vgd4PNHh9vmmgsnmcT433w/s15pxzHD+jjXlbjTxyXMj15mXecXci1/zBfML/M8X2LcVmQXOogj/s4t9XdUeruAvgW1b82klm9ZsZ5G53+1Hs56x3McsfGyVjA66qIqPz8/HkzQ9zpQH653HO0GX/z3bS2a/GAedB+9KixcwragbZUUFrs0Nhmde+4l7zBvr3lF1dWMd3PFS9yj5ajDmd/4x0L+/Cn67VdzUjZ/k7G9l5rU7/XDQyoqGOH8Frn9AcK2dCGSBQFqClYU4taQIiIAIIMHSfwIREIHIEJBgZVCqHmZ98MjWD/eeOwM/mhphAgq9UQlIsBoVtxYTARHIhIAEKxN6misCItCoBCRYjYpbi4mACGRCILuClUnkmisCIpBzBCRYOVdyJSwC0SUgwYpu7RS5COQcAQlWzpU8WwlrXRHInIAEK3OG8iACItBIBCRYjQRay4iACGROQIKVOUN5EAERqEygwa4kWA2GVo5FQATqm4AEq76Jyp8IiECDEZBgNRhaORYBEahvAhKs+iaauT95EAERqIaABKsaMOoWAREIHwEJVvhqoohEQASqISDBqgaMukWgMQhojboRkGDVjZesRUAEskhAgpVF+FpaBESgbgRqLVimDKMWHgZ1K7OsRSAeBGotWGFMVzGJgAjkFgEJVm7VW9mKQKQJSLAiXT4FLwK5RUCClVv1jm62ilwEHAEJloOgjwiIQDQISLCiUSdFKQIi4AhIsBwEfURABMJEoPpYJFjVs9GICIhAyAhIsEJWEIUjAiJQPQEJVvVsNCICIhAyAhKskBUk83DkQQTiS0CCFd/aKjMRiB0BCVbsSqqERCC+BCRY8a2tMos/gZzLUIKVcyVXwiIQXQISrOjWTpGLQM4RkGDlXMmVsAhEl0AuC1Z0q6bIRSBHCUiwcrTwSlsEokhAghXFqilmEchRAhKsHC18rqWtfONBQIIVjzoqCxHICQISrJwos5IUgXgQkGDFo47KQgRygkCtBCsnSChJERCB0BOQYIW+RApQBEQgSUCClSShowiIQOgJSLBCX6JGDlDLiUCICUiwQlwchSYCIlCZgASrMg9diYAIhJiABCvExVFoItCwBKLnXYIVvZopYhHIWQISrJwtvRIXgegRkGBFr2aKWARyloAEK+3Sa6IIiEBjE5BgNTZxrScCIpA2AQlW2ug0UQREoLEJSLAam7jWiyIBxRwSAhKskBRCYYiACNRMQIJVMyNZiIAIhISABCskhVAYIiACNRNoDMGqOQpZiIAIiEAtCEiwagFJJiIgAuEgIMEKRx0UhQiIQC0ISLBqAUkmtScgSxFoSAISrIakK98iIAL1SkCCVa845UwERKAhCUiwGpKufItAnAlkITcJVhaga0kREIH0CEiw0uOmWSIgAlkgIMHKAnQtKQIikB4BCVZ63DKfJQ8iIAJ1JiDBqjMyTRABEcgWAQlWtshrXREQgToTkGDVGZkmiEBdCci+vghIsOqLpPyIgAg0OAEJVoMj1gIiIAL1RUCCVV8k5UcERKDBCURAsBqcgRYQARGICAEJVkQKpTBFQARAgqX/BSIgApEhIMGKTKlyIlAlKQKHJCDBOiQeDYqACISJgAQrTNVQLCIgAockIME6JB4NioAINBSBdPxKsNKhpjkiIAJZISDBygp2LSoCIpAOAQlWOtQ0RwREICsEJFhZwZ75ovIgArlIQIKVi1VXziIQUQISrIgWTmGLQC4SkGDlYtWVc7QIKNoUAQlWCoVOREAEwk5AghX2Cik+ERCBFAEJVgqFTkRABMJOIP6CFfYKKD4REIFaE5Bg1RqVDEVABLJNQIKV7QpofREQgVoTkGDVGpUMw09AEcadmoGHKwAAAONJREFUgAQr7hVWfiIQIwISrBgVU6mIQNwJSLDiXmHlJwIxInCAYMUoK6UiAiIQSwISrFiWVUmJQDwJSLDiWVdlJQKxJCDBimVZa0xKBiIQSQISrEiWTUGLQG4SkGDlZt2VtQhEkoAEK5JlU9AiUHsCcbKUYMWpmspFBGJOQIIV8wIrPRGIEwEJVpyqqVxEIOYEJFg1FFjDIiAC4SEgwQpPLRSJCIhADQQkWDUA0rAIiEB4CEiwwlMLRZJtAlo/9AQkWKEvkQIUARFIEpBgJUnoKAIiEHoCEqzQl0gBioAIJAn8HQAA///EmVn6AAAABklEQVQDAPnq+mkzRLf+AAAAAElFTkSuQmCC",
+    "webgl_info": null,
+    "performance_logs": [
+        {
+            "message": {
+                "method": "Page.frameStoppedLoading",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Page.frameStartedNavigating",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "navigationType": "differentDocument",
+                    "url": "https://browserleaks.com/webgl"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Page.frameStartedLoading",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "other"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Upgrade-Insecure-Requests": "1",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "VeryHigh",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://browserleaks.com/webgl"
+                    },
+                    "requestId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "timestamp": 9069.125885,
+                    "type": "Document",
+                    "wallTime": 1776829897.933178
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "connectTiming": {
+                        "requestTime": 9069.127135
+                    },
+                    "headers": {
+                        ":authority": "browserleaks.com",
+                        ":method": "GET",
+                        ":path": "/webgl",
+                        ":scheme": "https",
+                        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "u=0, i",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "document",
+                        "sec-fetch-mode": "navigate",
+                        "sec-fetch-site": "none",
+                        "sec-fetch-user": "?1",
+                        "upgrade-insecure-requests": "1",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://browserleaks.com"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "cache-control": "private",
+                        "content-encoding": "gzip",
+                        "content-type": "text/html; charset=UTF-8",
+                        "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                        "referrer-policy": "same-origin",
+                        "server": "nginx",
+                        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                        "x-content-type-options": "nosniff",
+                        "x-frame-options": "SAMEORIGIN",
+                        "x-ua-compatible": "IE=Edge,chrome=1"
+                    },
+                    "requestId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": true,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "utf-8",
+                        "connectionId": 94,
+                        "connectionReused": false,
+                        "encodedDataLength": 242,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "cache-control": "private",
+                            "content-encoding": "gzip",
+                            "content-type": "text/html; charset=UTF-8",
+                            "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                            "referrer-policy": "same-origin",
+                            "server": "nginx",
+                            "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                            "x-content-type-options": "nosniff",
+                            "x-frame-options": "SAMEORIGIN",
+                            "x-ua-compatible": "IE=Edge,chrome=1"
+                        },
+                        "mimeType": "text/html",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[64:ff9b::68ec:4537]",
+                        "remotePort": 443,
+                        "responseTime": 1776829898230.013,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E8",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.browserleaks.com",
+                                "*.browserleaks.org",
+                                "browserleaks.com"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "browserleaks.com",
+                            "validFrom": 1775651961,
+                            "validTo": 1783427960
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": 185.756,
+                            "connectStart": 7.904,
+                            "dnsEnd": 7.816,
+                            "dnsStart": 0,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 295.683,
+                            "receiveHeadersStart": 295.575,
+                            "requestTime": 9069.127135,
+                            "sendEnd": 187.453,
+                            "sendStart": 186.762,
+                            "sslEnd": 185.748,
+                            "sslStart": 43.212,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://browserleaks.com/webgl"
+                    },
+                    "timestamp": 9069.42468,
+                    "type": "Document"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Page.frameNavigated",
+                "params": {
+                    "frame": {
+                        "adFrameStatus": {
+                            "adFrameType": "none"
+                        },
+                        "crossOriginIsolatedContextType": "NotIsolated",
+                        "domainAndRegistry": "browserleaks.com",
+                        "gatedAPIFeatures": [],
+                        "id": "42293B95CEB5E56A888ADC6699810333",
+                        "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                        "mimeType": "text/html",
+                        "secureContextType": "Secure",
+                        "securityOrigin": "https://browserleaks.com",
+                        "securityOriginDetails": {
+                            "isLocalhost": false
+                        },
+                        "url": "https://browserleaks.com/webgl"
+                    },
+                    "type": "Navigation"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.policyUpdated",
+                "params": {}
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 17268,
+                    "encodedDataLength": 0,
+                    "requestId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "timestamp": 9069.42875
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 84,
+                        "lineNumber": 13,
+                        "type": "parser",
+                        "url": "https://browserleaks.com/webgl"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "renderBlockingBehavior": "Blocking",
+                    "request": {
+                        "headers": {
+                            "Referer": "https://browserleaks.com/webgl",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "VeryHigh",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "requestId": "86304.2",
+                    "timestamp": 9069.429168,
+                    "type": "Stylesheet",
+                    "wallTime": 1776829898.236473
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 40,
+                        "lineNumber": 16,
+                        "type": "parser",
+                        "url": "https://browserleaks.com/webgl"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "renderBlockingBehavior": "Blocking",
+                    "request": {
+                        "headers": {
+                            "Referer": "https://browserleaks.com/webgl",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "High",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "https://browserleaks.com/js/default.js?v=57520745"
+                    },
+                    "requestId": "86304.3",
+                    "timestamp": 9069.429497,
+                    "type": "Script",
+                    "wallTime": 1776829898.236799
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 38,
+                        "lineNumber": 217,
+                        "type": "parser",
+                        "url": "https://browserleaks.com/webgl"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "renderBlockingBehavior": "InBodyParserBlocking",
+                    "request": {
+                        "headers": {
+                            "Referer": "https://browserleaks.com/webgl",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "High",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "https://browserleaks.com/js/webgl.js?v=57520745"
+                    },
+                    "requestId": "86304.4",
+                    "timestamp": 9069.429554,
+                    "type": "Script",
+                    "wallTime": 1776829898.236848
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 5064,
+                    "requestId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "timestamp": 9069.423895
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9069.431362
+                    },
+                    "headers": {
+                        ":authority": "browserleaks.com",
+                        ":method": "GET",
+                        ":path": "/css/style.css?v=57520745",
+                        ":scheme": "https",
+                        "accept": "text/css,*/*;q=0.1",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "u=0",
+                        "referer": "https://browserleaks.com/webgl",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "style",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "86304.2",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9069.431741
+                    },
+                    "headers": {
+                        ":authority": "browserleaks.com",
+                        ":method": "GET",
+                        ":path": "/js/default.js?v=57520745",
+                        ":scheme": "https",
+                        "accept": "*/*",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "u=1",
+                        "referer": "https://browserleaks.com/webgl",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "script",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "86304.3",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9069.431951
+                    },
+                    "headers": {
+                        ":authority": "browserleaks.com",
+                        ":method": "GET",
+                        ":path": "/js/webgl.js?v=57520745",
+                        ":scheme": "https",
+                        "accept": "*/*",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "u=1",
+                        "referer": "https://browserleaks.com/webgl",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "script",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "86304.4",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://browserleaks.com"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "cache-control": "public,max-age=2592000,immutable",
+                        "content-encoding": "gzip",
+                        "content-length": "36172",
+                        "content-type": "text/css",
+                        "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                        "etag": "\"692edbc5-8d4c\"",
+                        "last-modified": "Tue, 02 Dec 2025 12:29:57 GMT",
+                        "referrer-policy": "same-origin",
+                        "server": "nginx",
+                        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                        "x-content-type-options": "nosniff",
+                        "x-frame-options": "SAMEORIGIN",
+                        "x-ua-compatible": "IE=Edge,chrome=1"
+                    },
+                    "requestId": "86304.2",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": true,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.2",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 312,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "cache-control": "public,max-age=2592000,immutable",
+                            "content-encoding": "gzip",
+                            "content-length": "36172",
+                            "content-type": "text/css",
+                            "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                            "etag": "\"692edbc5-8d4c\"",
+                            "last-modified": "Tue, 02 Dec 2025 12:29:57 GMT",
+                            "referrer-policy": "same-origin",
+                            "server": "nginx",
+                            "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                            "x-content-type-options": "nosniff",
+                            "x-frame-options": "SAMEORIGIN",
+                            "x-ua-compatible": "IE=Edge,chrome=1"
+                        },
+                        "mimeType": "text/css",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[64:ff9b::68ec:4537]",
+                        "remotePort": 443,
+                        "responseTime": 1776829898335.639,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E8",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.browserleaks.com",
+                                "*.browserleaks.org",
+                                "browserleaks.com"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "browserleaks.com",
+                            "validFrom": 1775651961,
+                            "validTo": 1783427960
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 97.072,
+                            "receiveHeadersStart": 96.974,
+                            "requestTime": 9069.431362,
+                            "sendEnd": 1.324,
+                            "sendStart": 0.761,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "timestamp": 9069.529901,
+                    "type": "Stylesheet"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 21022,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.2",
+                    "timestamp": 9069.53098
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 52762,
+                    "encodedDataLength": 16072,
+                    "requestId": "86304.2",
+                    "timestamp": 9069.603749
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 20145,
+                    "requestId": "86304.2",
+                    "timestamp": 9069.605527
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 36529,
+                    "requestId": "86304.2",
+                    "timestamp": 9069.60342
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://browserleaks.com"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "cache-control": "public,max-age=2592000,immutable",
+                        "content-encoding": "gzip",
+                        "content-length": "14583",
+                        "content-type": "application/javascript",
+                        "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                        "etag": "\"692edbb5-38f7\"",
+                        "last-modified": "Tue, 02 Dec 2025 12:29:41 GMT",
+                        "referrer-policy": "same-origin",
+                        "server": "nginx",
+                        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                        "x-content-type-options": "nosniff",
+                        "x-frame-options": "SAMEORIGIN",
+                        "x-ua-compatible": "IE=Edge,chrome=1"
+                    },
+                    "requestId": "86304.3",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://browserleaks.com"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "cache-control": "public,max-age=2592000,immutable",
+                        "content-encoding": "gzip",
+                        "content-length": "3008",
+                        "content-type": "application/javascript",
+                        "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                        "etag": "\"692edbbc-bc0\"",
+                        "last-modified": "Tue, 02 Dec 2025 12:29:48 GMT",
+                        "referrer-policy": "same-origin",
+                        "server": "nginx",
+                        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                        "x-content-type-options": "nosniff",
+                        "x-frame-options": "SAMEORIGIN",
+                        "x-ua-compatible": "IE=Edge,chrome=1"
+                    },
+                    "requestId": "86304.4",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": true,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.4",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 320,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "cache-control": "public,max-age=2592000,immutable",
+                            "content-encoding": "gzip",
+                            "content-length": "3008",
+                            "content-type": "application/javascript",
+                            "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                            "etag": "\"692edbbc-bc0\"",
+                            "last-modified": "Tue, 02 Dec 2025 12:29:48 GMT",
+                            "referrer-policy": "same-origin",
+                            "server": "nginx",
+                            "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                            "x-content-type-options": "nosniff",
+                            "x-frame-options": "SAMEORIGIN",
+                            "x-ua-compatible": "IE=Edge,chrome=1"
+                        },
+                        "mimeType": "application/javascript",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[64:ff9b::68ec:4537]",
+                        "remotePort": 443,
+                        "responseTime": 1776829898422.177,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E8",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.browserleaks.com",
+                                "*.browserleaks.org",
+                                "browserleaks.com"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "browserleaks.com",
+                            "validFrom": 1775651961,
+                            "validTo": 1783427960
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 182.99,
+                            "receiveHeadersStart": 182.929,
+                            "requestTime": 9069.431951,
+                            "sendEnd": 0.737,
+                            "sendStart": 0.465,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://browserleaks.com/js/webgl.js?v=57520745"
+                    },
+                    "timestamp": 9069.617793,
+                    "type": "Script"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 7067,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.4",
+                    "timestamp": 9069.617822
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 3017,
+                    "requestId": "86304.4",
+                    "timestamp": 9069.617894
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 3337,
+                    "requestId": "86304.4",
+                    "timestamp": 9069.615712
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": true,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.3",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 322,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "cache-control": "public,max-age=2592000,immutable",
+                            "content-encoding": "gzip",
+                            "content-length": "14583",
+                            "content-type": "application/javascript",
+                            "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                            "etag": "\"692edbb5-38f7\"",
+                            "last-modified": "Tue, 02 Dec 2025 12:29:41 GMT",
+                            "referrer-policy": "same-origin",
+                            "server": "nginx",
+                            "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                            "x-content-type-options": "nosniff",
+                            "x-frame-options": "SAMEORIGIN",
+                            "x-ua-compatible": "IE=Edge,chrome=1"
+                        },
+                        "mimeType": "application/javascript",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[64:ff9b::68ec:4537]",
+                        "remotePort": 443,
+                        "responseTime": 1776829898420.131,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E8",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.browserleaks.com",
+                                "*.browserleaks.org",
+                                "browserleaks.com"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "browserleaks.com",
+                            "validFrom": 1775651961,
+                            "validTo": 1783427960
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 181.187,
+                            "receiveHeadersStart": 181.085,
+                            "requestTime": 9069.431741,
+                            "sendEnd": 0.947,
+                            "sendStart": 0.618,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://browserleaks.com/js/default.js?v=57520745"
+                    },
+                    "timestamp": 9069.623176,
+                    "type": "Script"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 41235,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.3",
+                    "timestamp": 9069.623199
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 14601,
+                    "requestId": "86304.3",
+                    "timestamp": 9069.623327
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 14923,
+                    "requestId": "86304.3",
+                    "timestamp": 9069.614254
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9069.635472
+                    },
+                    "headers": {
+                        ":authority": "browserleaks.com",
+                        ":method": "GET",
+                        ":path": "/img/logo.png?v=39295881",
+                        ":scheme": "https",
+                        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "i",
+                        "referer": "https://browserleaks.com/css/style.css?v=57520745",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "image",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "86304.13",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": false,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "data:image/png;base64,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"
+                    },
+                    "requestId": "86304.12",
+                    "timestamp": 9069.634459,
+                    "type": "Image",
+                    "wallTime": 1776829898.441776
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestServedFromCache",
+                "params": {
+                    "requestId": "86304.12"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": false,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.12",
+                    "response": {
+                        "charset": "",
+                        "connectionId": 0,
+                        "connectionReused": false,
+                        "encodedDataLength": 0,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "Content-Type": "image/png"
+                        },
+                        "mimeType": "image/png",
+                        "protocol": "data",
+                        "securityState": "unknown",
+                        "status": 200,
+                        "statusText": "OK",
+                        "url": "data:image/png;base64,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"
+                    },
+                    "timestamp": 9069.634511,
+                    "type": "Image"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 6316,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.12",
+                    "timestamp": 9069.63452
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 0,
+                    "requestId": "86304.12",
+                    "timestamp": 9069.634522
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "https://browserleaks.com/css/style.css?v=57520745",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "https://browserleaks.com/img/logo.png?v=39295881"
+                    },
+                    "requestId": "86304.13",
+                    "timestamp": 9069.634672,
+                    "type": "Image",
+                    "wallTime": 1776829898.441967
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": false,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "data:image/png;base64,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"
+                    },
+                    "requestId": "86304.14",
+                    "timestamp": 9069.634986,
+                    "type": "Image",
+                    "wallTime": 1776829898.442285
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestServedFromCache",
+                "params": {
+                    "requestId": "86304.14"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": false,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.14",
+                    "response": {
+                        "charset": "",
+                        "connectionId": 0,
+                        "connectionReused": false,
+                        "encodedDataLength": 0,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "Content-Type": "image/png"
+                        },
+                        "mimeType": "image/png",
+                        "protocol": "data",
+                        "securityState": "unknown",
+                        "status": 200,
+                        "statusText": "OK",
+                        "url": "data:image/png;base64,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"
+                    },
+                    "timestamp": 9069.635028,
+                    "type": "Image"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 3082,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.14",
+                    "timestamp": 9069.635032
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 0,
+                    "requestId": "86304.14",
+                    "timestamp": 9069.635034
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": false,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "data:image/png;base64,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"
+                    },
+                    "requestId": "86304.15",
+                    "timestamp": 9069.635726,
+                    "type": "Image",
+                    "wallTime": 1776829898.443029
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestServedFromCache",
+                "params": {
+                    "requestId": "86304.15"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": false,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.15",
+                    "response": {
+                        "charset": "",
+                        "connectionId": 0,
+                        "connectionReused": false,
+                        "encodedDataLength": 0,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "Content-Type": "image/png"
+                        },
+                        "mimeType": "image/png",
+                        "protocol": "data",
+                        "securityState": "unknown",
+                        "status": 200,
+                        "statusText": "OK",
+                        "url": "data:image/png;base64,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"
+                    },
+                    "timestamp": 9069.635755,
+                    "type": "Image"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 2949,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.15",
+                    "timestamp": 9069.635759
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 0,
+                    "requestId": "86304.15",
+                    "timestamp": 9069.63576
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": false,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cdefs/%3E%3Cpath fill='none' d='M0 0h24v24H0V0z'/%3E%3Cpath fill='%23fff' d='M15.5 14h-.79l-.28-.27c1.2-1.4 1.82-3.31 1.48-5.34-.47-2.78-2.79-5-5.59-5.34-4.23-.52-7.79 3.04-7.27 7.27.34 2.8 2.56 5.12 5.34 5.59 2.03.34 3.94-.28 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E"
+                    },
+                    "requestId": "86304.16",
+                    "timestamp": 9069.645273,
+                    "type": "Image",
+                    "wallTime": 1776829898.452588
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestServedFromCache",
+                "params": {
+                    "requestId": "86304.16"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": false,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.16",
+                    "response": {
+                        "charset": "",
+                        "connectionId": 0,
+                        "connectionReused": false,
+                        "encodedDataLength": 0,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "Content-Type": "image/svg+xml"
+                        },
+                        "mimeType": "image/svg+xml",
+                        "protocol": "data",
+                        "securityState": "unknown",
+                        "status": 200,
+                        "statusText": "OK",
+                        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cdefs/%3E%3Cpath fill='none' d='M0 0h24v24H0V0z'/%3E%3Cpath fill='%23fff' d='M15.5 14h-.79l-.28-.27c1.2-1.4 1.82-3.31 1.48-5.34-.47-2.78-2.79-5-5.59-5.34-4.23-.52-7.79 3.04-7.27 7.27.34 2.8 2.56 5.12 5.34 5.59 2.03.34 3.94-.28 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E"
+                    },
+                    "timestamp": 9069.645319,
+                    "type": "Image"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 465,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.16",
+                    "timestamp": 9069.645325
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 0,
+                    "requestId": "86304.16",
+                    "timestamp": 9069.645326
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": false,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAA0CAYAAACDzrhBAAAC3UlEQVR42u1US2gTURR9C21duzBRXMYPpnUjiMvgQqidIqSdjFmElhayE7vJOh9wU2hpPrRW6aILxWahUASLTQtqcSFiyU/BopAJFOnGtIlKa9LrvZ1JmpnMq52piy68cMIjc+9593PuY0xnRfFmZ9EjRGVJyCEqKnJFSRiXpe4OxrPVrq52WeqZQOcaAjioyh4hkRfFtpbggtSztE+gBpjhooZEvi1MGjnWjUMUb9TMS/svBNWCt8fJ1IaBBQKQPd1jDDubt0wgCVkkEMpWCQqSsMno5xAZbBy+BEVhB5u/AUYpg45dhVkZo3jrkiIklKdZAhp/Q4kkSywlZSL1hff+K8c1+0AkJE9eOfW06eaW4GYjeZLCqMOqRsrqebRR89E2Wxw6bTGIInKIioqcLQrjCP6L5IhBuz0GE+hcQwAH1VMxSDhD0NYSjB+X9gnUY1FDYo/CZLOD4z7AdBrgawngWwXgxRcA16MWknhzzZq0Zz8pCvyxDfDzt3JeKwOciWvLsSfAydSGadi//1KCbjwBcD9VzjuIiw90WURhjAjyeoKrMwrOTwG8W1MIXsmGvcgSQZnXrNmPe+lfnjb02SSCTR5Bvf47L7nT2DAsoY65VQXXZrgEWAIpjENAo7v+mK8HFN4oEXTQSPQfL2DHt6oA21XlbKRKJFC2k+SpdzibAHhTBHgtt8y/jr0XiWSJf6RMSHmBTYH2UVFJ4kblNKe9e7M+uNlInqQw6rCqEUKWGtao+WiZKIon+/r67nk8nqQZYEzU7XafZv39/alMJgOVSsUU0uk0+Hy+tywUClXBogWDwRqLRCJW44Fi/xP8C4JwOLxjlYBimd/vXymVSqaD19fXYWho6APr7e09h2qcGx4ezhJGRka26k7JZBIGBwcz6LiihyRJz3ANHC27EQgEPlPw/Pw8oN4jppeLCJaXlwFveGhpO7GcvNfrfe5yuY5ZXe+7AwMDJw7q/wcAIUM5Uf+LPgAAAABJRU5ErkJggg=="
+                    },
+                    "requestId": "86304.17",
+                    "timestamp": 9069.646427,
+                    "type": "Image",
+                    "wallTime": 1776829898.453735
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestServedFromCache",
+                "params": {
+                    "requestId": "86304.17"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": false,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.17",
+                    "response": {
+                        "charset": "",
+                        "connectionId": 0,
+                        "connectionReused": false,
+                        "encodedDataLength": 0,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "Content-Type": "image/png"
+                        },
+                        "mimeType": "image/png",
+                        "protocol": "data",
+                        "securityState": "unknown",
+                        "status": 200,
+                        "statusText": "OK",
+                        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAA0CAYAAACDzrhBAAAC3UlEQVR42u1US2gTURR9C21duzBRXMYPpnUjiMvgQqidIqSdjFmElhayE7vJOh9wU2hpPrRW6aILxWahUASLTQtqcSFiyU/BopAJFOnGtIlKa9LrvZ1JmpnMq52piy68cMIjc+9593PuY0xnRfFmZ9EjRGVJyCEqKnJFSRiXpe4OxrPVrq52WeqZQOcaAjioyh4hkRfFtpbggtSztE+gBpjhooZEvi1MGjnWjUMUb9TMS/svBNWCt8fJ1IaBBQKQPd1jDDubt0wgCVkkEMpWCQqSsMno5xAZbBy+BEVhB5u/AUYpg45dhVkZo3jrkiIklKdZAhp/Q4kkSywlZSL1hff+K8c1+0AkJE9eOfW06eaW4GYjeZLCqMOqRsrqebRR89E2Wxw6bTGIInKIioqcLQrjCP6L5IhBuz0GE+hcQwAH1VMxSDhD0NYSjB+X9gnUY1FDYo/CZLOD4z7AdBrgawngWwXgxRcA16MWknhzzZq0Zz8pCvyxDfDzt3JeKwOciWvLsSfAydSGadi//1KCbjwBcD9VzjuIiw90WURhjAjyeoKrMwrOTwG8W1MIXsmGvcgSQZnXrNmPe+lfnjb02SSCTR5Bvf47L7nT2DAsoY65VQXXZrgEWAIpjENAo7v+mK8HFN4oEXTQSPQfL2DHt6oA21XlbKRKJFC2k+SpdzibAHhTBHgtt8y/jr0XiWSJf6RMSHmBTYH2UVFJ4kblNKe9e7M+uNlInqQw6rCqEUKWGtao+WiZKIon+/r67nk8nqQZYEzU7XafZv39/alMJgOVSsUU0uk0+Hy+tywUClXBogWDwRqLRCJW44Fi/xP8C4JwOLxjlYBimd/vXymVSqaD19fXYWho6APr7e09h2qcGx4ezhJGRka26k7JZBIGBwcz6LiihyRJz3ANHC27EQgEPlPw/Pw8oN4jppeLCJaXlwFveGhpO7GcvNfrfe5yuY5ZXe+7AwMDJw7q/wcAIUM5Uf+LPgAAAABJRU5ErkJggg=="
+                    },
+                    "timestamp": 9069.646461,
+                    "type": "Image"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 790,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.17",
+                    "timestamp": 9069.646466
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 0,
+                    "requestId": "86304.17",
+                    "timestamp": 9069.646467
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "renderBlockingBehavior": "NonBlocking",
+                    "request": {
+                        "headers": {
+                            "Origin": "https://browserleaks.com",
+                            "Referer": "",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                        },
+                        "initialPriority": "VeryHigh",
+                        "isSameSite": false,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "data:font/woff2;base64,d09GMgABAAAAACcoABEAAAAASLAAACbHAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbIByCJAZgAGwIgXwJnxQREArJNL4qC4FcAAE2AiQDgw4EIAWQWAeEKQyFHxsjQSVjnN7scQAjfHOjCDYOQgT4ExqJEDYOhILhIvv/j8eNIYIOyNrfSGzExYJhnh2k2KYdyBHCA0/GZBIOBu9v3pfkv1nQTWHY7IVbyVZbt7jNkH4kVq3COHAKd0652KRnUoqGTlb7T5v2JuGQG1b39tYz+WRo4NoqpWqgblQl2CGLNg7En3fl+sM073NnYNvI1+Tk/V9b/7u5EZ1kkpkVfeq7H3FZRCTYk6KkgpLaraj4lbVAZ/3rqDjsAL/N/mHHnKIDGwujMZoSkydhk4pKlAqoGBhzc1Z+Z8UiXZSb05WLcnW975Uu69zPrT4DnmRgpeivrGZdr/0CpGHfdey//ot6JWI8/Hdv3ldm9h9fWtGAlGoRaE2wWTxgEYhaMPn5obXY/wD+5E9z5czYCa+UAqbgU2oXgKzNEe+e1DtOUiBIgVx89vPMFuj/WQPOpTZAmmh+5sUy/NJW/owJ5xxtlQyt6lC7jgln0bRQ59acQVosxwQhtrPkyfb/Xxd+QtgGOtD6VFZpmPkf0wlUs/ZPXsbc59utSDW+QshqE90Y1iQMFprnluL/2TTbGcmgO1bC3fnd2zsOFB2VXaqd/2e0+2e09nhl+2m1ljEkhSTZzrN0JAhIAaAKgO0AQHVloGjSXVKlToqyi//9farZzsyNf81mTzABDmCE8u7Lsp9k12Vr6dVat42aUqwTKuCyixTQNy1wAb3U19IaBdOau2eaCRbCPfvT1ESs2l2bLkSRxSF3bOTHL3ndMDbrYbiIxidSAcFYneW2sacYsoX5G9Jk+9DvOV+hsBMQAI5DhGisvgHE3ShkaKIE5LsCGH07QI5PCSCggwGA6ZZB5rZeTEDz+8MvZaISAH4rYhUD8DsWXQTAn2gSHgCfIBpypXdiVy98LmBzI6IxFO/NKaABiBcpVwQgAVfVOEES8OuUhD6jVTkAhYAJ4OqOtRRSEibUMDYqvZSIJkpNsF7GsHx6gt5sW7d+jJ9UAhnJnIvfjHNqthwgUKg7RxgylkKQqJEog1rkoD7nCcTm0zX6SVJoAr7XNwHwAfoID+GXHeY9ZPS9rrtIwUAWwcmXlr+rAKj/PH8iOx8L8SyDd5QEXT8fYlrD/VFiwggVq7vxgISSKZv8y0WzEHzIi48YRvs3m0atUoK/dxDzBrGlPxZsG5yqk1gApv/qTZz9cv9JZHms3wiAT83pWaSn1NI8VAvt1WqWHZ6rwNVsQLE9BslNaAkUlQFjmr2EeuWB3ZAcysPmHDUKWmrTb68ymnXIEk/ZV6QoV1sIkDpEGklfVW7cvIPq7NYXKELVGrWmfSdVarBL9/GTD3gJ5ao06Qwsmermz9ZlwPS8VPKhB9RrCA3X9D6+/2hvT2NDvaqutqZaWVVZoZDLystKAaQSsUgo4PO4JcVFnMICNovJoNPy83JzsrMyqRQyKQMkpqWmJCcREvE4LAaNgBkA1RFvW9kK/JRvr45sbxctPxjao9uJrZWdwvk5GHEEPRY7mkh9x1jrDVtocFmvzo1LLc76nkmFIYT999VGUx6NG6FaF0Cw3hmRuZELstrnQWkZodul5pTs8XondFW9eQN978gEGFVzOgGToXltEh4/2kp/TGLEeUbu2LKseHXJhbBjFm63A+E7laIHSilHkNuLikecEdQ1ArGw9n3mPJDEetE0w/7k7eU7BYiCCLbk+UPRjgoX2NymJ8I2MwHX1ZL3uX2RKA8T2047EdRTgu/Gki7fNRrJEVTiXVN+ElIabvm0IewCE0mdIEBwlRBDxUA5MEm4M95knZcsDb9DNF9khMeky3ZTCH2UjZQklAhy6uPDmpLzPrev7N/E3US0YBcIoRrJZZigUj7uxhFLH9KH9TGqUZzwnn7i2/5HAA/hR4g1pFiZnMz8xbLFy5ksJZhMeQmPvFTztQTNQvzJSRa6a8L6fSca+RVCDeOdSOpby5fptOtEw45j2rV5kCQYzgVv+JoxIpiDngrdbDDWL9bfkUFizZDwivOxPi1dqtfrFEW3R5qOmzTD6FqcsgMqOI03iLI8V5egDkwOFtwN8VkGlwsNrvnFNqGfM8Vepqqr3QmhI7SwfPzBTCbksjxRnGgh2WHlJ6tbCJJb2GNOFicTNnMmgcs9/ivXXFPruRY8J4J+KBuz9hGigOYIntwyiUPdWt8qt7epTjDs7nTao3HSD9zDHbkx3EJqOqm8T8VF7C+5Yw1bff7ApPOOp/ZrsJXmUEimao+iiImP7OJIS+gxuCRAg/ewaegrZ41oeJpnO5XzJ9zQjBbR0MIbnVx4e+ZOp10urOja3zEppKm5R3Kxfi3OAvLA8ztomG0fr3IDac1ogSEPVeEhiSXt53qZhI0fzX4snYilpY+XxwujsvIEp8V5ApOCpzQ6etOPAkV9F1qdQ4PndXczFMDleUShIqGHWFw0uOxd/koRZU4qIr7EW2TkPdYjay2URWyZtJ124sKHy0nmxnpw9XBYk81F4Xta7oirThy2p7XYFAuSRalAOUrBLxQCbMxa47hVoHWMLGhz9cOyiI90IxRFbchCmGw+s3CakmVXLND20XifQqWA2o8aAhoCiI1JTIWTN+pm1hEsBVsNPmDUcN1xXEEs6PKFAj6Rk1XPgKTzTc3Wk6IAP4LT5jJBvv3qhSYZYTY4WHJLFxtxWE/twmxVZNjFNrWQLVXUpTDbaDxwgB4A6y8rSZTyJPLiej+FKy7NHpQPHhi75gjXuurSBBgXjOYbBzLLv3GLaMWFCBQ8j+NNZXiQQrA8OwgSpkNrOOcJ1IQBn+kBW2AekAWB9suEzdiaDJRCY6+TIfOYa6865T5RedopSkYeXMBgSc9Y9obx0AM1AWETlglXwKRXePkqBOOh0gs68qbC5Pbiu2xhYOACqNauEqRGsVr76CqYXL3rBsB660SgB+a3PjM+1I5ViJfF6bGc7nkuzu1Fr2FfjQBbZPJrg1RNjp1h57NLjuBA5x0RLeqYFuMvDbsjwlm2B2OC0+JIaDgtypX96tHssGMQ20FUdnPRDQs1wHKoIOkttzOFqNBYEAyWDfyTAN3kwpB5tYnQqXB5S1RRHQ9NwctYWL6kqx8K4FB8hQZHkAdYrfpuu7SgKfvjfZPx4t6y98Jp1A5yPaTvNcdhx4vaxY9oBk5ERm1LwB3Aqz/EcRsYVxFzTbDWHsCO6FaoQ9Ps3uDEQ/B9do9UGlqA0JxDNe1aIc2eaJxRqLZC1afgy4twLFiIfvEfh0MYVavdBzkMZ1KIIAjZqDxKUsUzf8e1OHOH2cZQwCjO7S2bkVI6ACAsYC3zFCcmJkDyRnc3FEbdBaoRBUcbaG/Y4XuimQfrNjkjLAhe8gFLkzc2IXzSTPbF+yfhK6rA5CVf+qohx7d6JLrBUQmL0ZSaoOsHdMEugC4+LO8SJvXu9cAT12mrcWvYqzyEMcczVcFB7SCfqLpQ9lME6bcLRY72gl9zHpb89P9IWx5oLbe8vwmw0VQLbpen/Q45w9ev2Nn+8+176Zl8Ai9F/wMdxwJXdkPma0NNmN7j19xHrv5UsfTis2B3SkHPI3haJuFCuEQiI6aosYWL1GSEjmf5C+O3TDiafBm/27QRrqg8VhyLf2XUX4wKIXApRONFD1zI7X+oq8IXn+5tqmYqRLVF76NiMTDDa9eqieFH912ErSjEJoYxY2jA8oZjZAam4OrPmH/E0BHj/Vzd4m9b8zTxNgKTDOf5rfVDVYY5fmepKoYQjyXHAoaqodNejZh18kcqty07zGHIdsEHyQ3KnJat7eU7Fv4FrTDL7XlKrM7B5+wenoZ14hZnfg7iLcTpHQ5zxtLNH6ogMUJcld5qndEpthzRtNiFtAVv2QoYwZhE58cDAQoKDBQgpyDAcu3LkPpD/asAKgC494H/y35LyVs9MEKyETzITUwBYZbedgL92Bnr7SSvN+hA35kLdV+30+X/cEyOuVj64Y518wtBzga/EJxTttJm1hpn5h1LQbTrFArTCqXeVXVYd9qwoW35Ybtoq85u6XrMRVex1WYKnbLlmxudtt9wQ9Nb985ZPTPjZde7oRflwaZ6RqY/OVAWTzLwX/m0LM8fg/i/egbZlE9J9Ld4otDAFtqstE0dFUNjY/0tgRJ6hRR5/uDgP2XqCnP+k5KcD7X1I99qLeSGZ0zR33grw65+Qkx9QdVSLf5PALqX8LfpQYx7mjMQ5KDhFuWFJCVGonFUAqGXC6nzfIQCLbQjJeQR25vxFaF4E55L2XI3wRUC6oMYouYT5xECjAPhsbAYpAdZhsedJlhbRRYoqYMeGkqkypCIvQH4l8xt3Wdj5H+HifLc2Dxp54/OKYpRDvdZO5QMyeMg9ciiKTLeZJeaw4dsYs91PWtO7ta+fGfzdtRE0em6fVxrO07iwfam6P0BgDLLRTIXOOFYHiTpQTpkIRkUmzFo9NwUMsy/itz3Nz0WvR2egB5fMaD9zbQkZYiseDOh8TItscObQe7Zk/ztMTYLupGDQk7sEgmlrUIu6lLJhPZz3ryC1+a/Va8dt9AH6pWCGMoZnuJDwC4ckZWpM4OJMMnOrctwqs5rjeTTPw8NCNayqeFJeeyFe2XPKDwi0oRPiiN03AqT5xmc8bwIGb2KnlzxesEsRCrsN8CrNB8n/av+dn6wGX+HtzHGkFUVWLzygN/0jqwQn7wQ/2JfEswoPcWHdmf8CCaScHZca2s2R/HggW3CeMwgU1fswoc5SpXXS95d69WuXordP3HQzXQ1qST9glhSzGRLgGMdX/ybYDTqnYtFjvmTaHmIWCq0JbvHCrVZTSwalFW9GIZ07uIm6Z1w5lOgZ1LgFBJzpfpelcAreNFxQWxKsZ7aPikm9QEhevOGEKXeWq3tlFEA1P+q2EMfVbasm0lTBkDPCrU58vOdZ8KCZUsN5laNmHkXPE1dHFG/huR6eoX4P6Gy0FegZwAUNN5Or7nBN1m3iYttiUiAYaeBgQKM19Sjo4vpkIIeebv3kU4OON1x1EJPVzw3lrIo0LUVKI8Z0cWQaipd52IrjZcDcYWZ1yJcRXlrqhXhMXl+HRJPESAUEbuTzQiUR2hldhPCUBCVm9Q426B0nWgNxpyzuXwyrsWAdl0v7f7ZiDwkMJn5/NRkMDwN4j91UTUaBBrYyakIoq7okpPq1tXFx/Tu0Z4u2H9AifRPI4OAN1O9c2k7OnEidKB7aTs6I/LEkGp1lqx4PmV5Hl0wGcFb2K0kjmf7N8qlGsAOxJFqvGr4jxEASRRqOSkIcBCPCBDSl79b4aHzGqBXHwhTn0hUKBk9pISyCJJqVrvkEEc/yPEoEEbAmSvnaDkPpb5SasGp3nF8HxRBuiPPexnYR9QQLQ6KfLFil1XsrgPe5ICAJFUu7FaaTp9cPdRMZ0lZzXdOm3E37gf3ujDPQ+q9o9I7yHjfrH20VL+xNJ+Z6Kh6e5b85p7zbbff740KVsJzqm6wyuqh0WF6Qb5TUWEqaEHZ9TuV9mHuHWtvu9Ipt2q1QK6yj4rUczf3aDvS1nWkq/VIa98RI8zFKxpXdOoV6WBsRAQpNj2VhI6IANF6cWM/HQ7aJr14jtU4++wIJ3VzMz/1ydFjcz8dKUp9t3nK55NQnpcnlPl9On3S99hU5OcLKuAPdhPjzf3ekBw1KgK9bDtdL+06TLxsifrlsFzJ5beMxbeTimQlzLwRfEZ89cBSc8a8H2/XNXrJQWlpzpX9l8qE3z/aY1bRToWMlPbm7Exz7QOWRw62K2Ur34QrZdedM93uZnvd9c09MdgkS05lzPjW15yrVfaHxxdjc2WF5fhye5b/z4Kx9Ij1jP7f3y3C0G9iVmL+juk/4rZ0ZX1h5UCxl1q2eoY6VlvH1Su9p0AX5nS/o2WNWXapZaDml29lx8UrrhjXB3i3uwH57PawZEVe1UjTfHiDxQ12eND1z7fdYMXBDCPHHF6N0xfqk+HJN7lznlztkKWibH3kyZvN5NdaAwZ3qUk1SFL1uSL2tbZBya9rZV3c0ym79ia9/jEUNXcNVMrbFWAlJp4birKXxtFZYTB1x////enW+1HHdUtzp+7ryhvJZYNiKrZOQSc4Z7i1lVDa6YqKIz/nd+39NUd8QM5K6WwoTnWKRwjZsQ1UkWxgNUUXTM5vVDQ27JIxo9G0UgIG/j0Jzk8PLzB5R6JV5FKjwqkF0RvX6dGozGhKRa5NXB2m1ulL5pPhqTc58x4CneDLmbkG3qdu7SS90ew3uE1OrkHmVJ3msK+3Dkp/fVTewTudvGsk6fXWDv6uroHKsvYKUgU6nhsaBpfG0djhsKiZzhDBOD+II6ZsTPB7ur2Xj/2Hg+ZZPfsPZ28wmltldrl29PY+W6YNuWBXK9RAc+EoFDZ+DUQ18ElpRnqgkSqR0CJsqDrzL23U0Fg968/xSg67sCtr7A7pzo+Zxhp+fDhjZ5AU5vd+i3MxUbgn7LpyLu/9Um1PzkHHnB2rFIfjsLLfXE61pT2fyjI/eFWtZJr3wCfTk7ic6Djpb0Ly++fTCXzO1KceQHPh0nPc2NHIL29+FPz1VDBy02VOV9PQ5Hs4wBfCrxNaXK+53iBYH3jZhFD36qrLNRcrn+c2Dr+InD+49f8acGhv6sv1w6nEk2/LfkFmI4jLOIcT3oz//dEo+zgzTvtwp2mKKDbVkwVagybAcddY12vAWnhNGiO9sl48Fe1uBro9wekGT699wum7B1PdArhMQFNFXlkxXrB6Jt8g7RBgcbK3VeLIddGZ49Ti5cE/jO2VNryX/8tdNQq2AZd1EdotmqN4h6fEyTRrsFXLJqA19dhvHRmnMai1y1oHCi7ZUqIB183LrboorTqNXRDMd8L76ux5rFHbTLNOYzcQQ55Z5Tj8PAtazK5s7d48CBR/eoVoOftHV6rP6X/+73WqJzVhcX026+N5VU/vORX14yxk1eG3nsW6rPcmLt0LUPW/7uah5uprnyaODDkZuqVvZVa9Tvi/gDRxnrJPIfa9midbH7xS75dVHm2G1YPrSvesnY8vnPv4aOuZ9pKU3hoGzm64wTgft4HX8ZE0Xxn8ZWq6RyFTjnDsoi/uqa06s8mYSG03rXbA/kFxeRYpypH7hGVGxCRQd+M57hjbWhyLgWrKqSg9+DinXXzdm+aRuEh1mvGgEDheQemh0ZEkFabQo9x3hkvtsz3z5t99q9jVeXPi8sKR/uo36ruXrZ1cPhx43X9ifv98aVc6ekTUZ5KyvAD7sPCfPe2jeVzXI7jQVlxRYf+jhAkfmxM7zcstF6zWF7SM40paLckWWUYEJwvDRLNMS0qNsXqxptXDhTeG/tQ+i1yzPOPM+ATjbLN8C+q40fO8f4396RMWWeZ5xtS4fMtKaM2aoSMV+smUTxKSIOsfLl/QJbqluUFWVmycn0MzB9R3MKpCXnnvEDdqWmVBJ5GqhLurryeQKvR3a6OHCw7OCz87WC4YOE8U3ls7tfzPtOeQzgYjqdYllzGIpXaL5/+bh+hc0EKJi2g04qA3ziFxMtX9VqA3aY/GQc2W4tx0Gj5VPtLc6GgdZFEWo1XhoOeJGaFXLb+CQ89yt1ZeNFQNZJ8zdW84BGhZfC5mSlL8hwFZ45RkaVBRt3L6bO05Z5b5/9Zlim+XrjduvU6HGCMuioQzV5X2YbTqjMjZKnnUVCWYndXq8Xb1eauDCdR85SXcxu6t4xWw0jMz8T/9ZAOJ355NQFicdOvR+zWTUOFldr5XsR+yH3a6bGWvUrV64oRq0dnForDrvkz461DVc/WRif3dRTMIquuFdJd5x/Lxj1XN386crlR/3th7iN/Uqt/8GRg/oSzCWHuZjxiObIwcFx6LT2qhTE5hJYTK7QfDD9sQzXxS8Yz8REPo843fX412sJW7S22WosGAyARyAoLkVDglLGfNLFF27UBrXX2vrDvjMAnLD923efmO6XogaA9NxRsHXVi40N99LngVOqGY9s6gRARRiy1TD8QwEEFJwYSGNL3x3AKGoEDA5rMYbKGAxRZ4WQdZNEZoiaMM3Vj4Kmes8jCYe3jPvY2pGk41v7iCErivwmUDEBZQ6wAicYNYOh2UHIpBJ6OCQggoNIYQahKyEZBj9OWs9Re3GBDDurvxJws92EeG9LIxhNAQwn3MrYMsXvtrlwdodmBz1NKKjU4/e1RqQVuvE0hl9+Bdnn4CmwaUY4Wnz1548GBjroqmZO6WH5lL3JgD3QXkkDiaiOw7V+G2QTwB7zK0ZuIVTnEVsyQ3ipk/9VQGAtlVeObO4kOrD0crls+6UH033YahRXiVMxRzybMZ83Bnx0WCXHSO0NyR+LD5RNV/G/Xj/f/U1235+SzIUPOKTDpdkRk6L5OFzigojI76JROkRuHyS5jtWR6wUqsCFR5k9BMjjE4+YmkTEJGL8D79l5SUKqTlBZqEENAPEdsr/OZKKWySICd4f+nRqmXnIOHGGkIjh2Tgid1Lr1l6Ebu/Dl+qlMN0b4yOdfcSICLfdzLLEgMHICKns7KlIZVydeFk9SVnr65C2xhNieWzhOXtUUIEOd1XkR63STwJu6SvR6NVoaxDIeFcTvd1QqdkCo6zv5HsdDmQImFhI5yaeOFF7oVurURcaU7n332L7GMIkgvuEB7e456clRsc4PpQEMh0pTu3pSeV2cTNIqkmiUfyFVZxud2R5P4mYi9nNJ2w2fUx4mhEKkhMs0M/IBJPwboMEcX4Oidc5SEw53DL/c3pmkIlv7iSHDBf6QqdtAGJX57vzHFszdehu+4hPN/52QYkWsaZQHapdUOLoaJttEwdvCUNKrbhTnX8p2bOJL5sdX5kU2MuTdBBGaabZpqmls9iIWPYSWuRhchZx9dCAlX93eH8r7mKCB0KFNoafFf9UOmLbRsCDY2GjYf1bYH6LuCPsn+3p5ulkLU6naq3RT8p+2F3bANRXNo3mlzoh9PrPhv/ySEqyzcqE+dSYNOCa3d4Z2h43GrE8UeAtVsnyGxa/x2TkJS5A+sW8GegX65HYm75g54Yet2AUhrjy2UJk7FN1ZVm29j3GwYq2EkgG2+lm2mWx0sq379nIbHO7tVQrGODe3xWBjoqLCe2QFzPKUzGB/nHhYSG5LtKQdHP7aFQe9JF7pmvcAhePd4ScPnZ8WQe9K6ZlWPs+OTLZ0+HXuybmNn46cnw631jmJi27q6YNgw6uq27M7rdyIuprTx6/mhTZXPsmQBlxGkPNRZ8IIiW3PurnWvPxXaB6QnxpFPj8d2q1mPD+xOabb6MRDe6BJPY2FQsjZDlijU8QUQ4HITBSu/twGhLeynP4LxKfKBSI01npjAstbytVZVF2LmHQKf3UciHVAy3E8y2w0TjK34Y5yK4pz0xISAgNp2YGo9JstZ9B1LXzvfI5WlvTaxI92VzPD4BpN/BO7ALQdHhtvbCtki8kBDino6NOL6Azkvi7hfTvguKVxwDMbFYPCY20I+ATtgGUQYvu/vGhbsEfvN3X7baRnrA6CORDzYwECeZ7YfAJhhWW9pHmXcWyAmBNRrJupPMqJTK9g5Vw77Zntbo9LTk+IQ0nC/WuQjuA09P8IWauADnAJQSEFwH4CYX2ayvQMXkA78eYTW5TADw3z44FIZEoTFYXCji/3+EQ2FIFBqDjVwHlumw5TPYUe0igHDVgoENbGefbIPk8dyPXpu+pAvq1QAIAFqqc4FAR/3+qX2mb6wxdSVgWr+mLgZw01c0n4qQ09fcdBUQxo+XfKcv6SSHXEN0SpJ3w5DUO2peB+5GvJql5gkg0FG/f+pdDFMb07wGxPo1zXMADkPV5nWERBQ3fRW4iB8v+WKI2kkOrYT8U5K3WdJ/aYYZNnZ297YdMHPY2aj40WjNhTnleBzHu3vfEaBRKqLasgQ0/DIoeG7w4gYGp7jcWGOEY+RqF/2RSIwu+olR08N+n7hRHMfjUT5wdj2w13OLmzxXjt/GC/IL6YIL8lYWTa05IZgky8gFYzQDBH5h7HY6zeYMgBr2WA6KF/4rSuCeSXFtTe0nFoZFLgQfsqTgJZojUjORernfaKtzGSyUuGEHcrFlyXhMcjj3FClwwS+NILNHlA9WLwqaECnHLKnCIB1KWa5VVfX7MEhksQdokSyygJPClWZd6kN+KQXmyJXUSie0JhwxZYiyQHo48xSRh/6ymwPgdUFzn2vanZ2ilFvRy4XYn8hVA4Kq31JgluBGwDHPRFF5xgtynQD93BgKkeaUwboGYcqbuFWqTGZgYAmdriwGmlkWODXwG5ocSCqC1tY7fRW2HHa+4tQw2etxA/QpdyHtcq9Scs7HUPrmaE4iQF9YllBvrnYEWxzQ7Ji2GqrfSopN7oIw2kr73d4Ot9iMniYQbEVVO7YWaVgblhswqBRp8MitYsQ46LQMglZBgTKUBnEempOMcdFaGQBILiZ+oiYJ/Q2SXFqyw6oCazMzuQVSqt6IGRXpb1s3ITdMTtXMTMjYylmrpUSDW5Bhfwl38VDFKDCcIppcQrbmrAqZq7rdBrvsctcTAnRpgrbKxAjKWSE4IS0hGXIkUwOTtXH84c15d/nlJC64YG0Nuq3WtVU/tQvBS9lxtdiTgUN/HVEXcuiYzHhVaYPB2AXMUJFRrj4Dluq6a0WWYvB+tErCT/GMWyVMUUSTjQjkTGpdsFEv+QkhE+PDHVr9weIS+7Q5DTLPydwV2fOOiU8Mfi62SuUH0nKPUYqa1WqNHXr/hk3uvi1J5Oj/Tjc/L21u1J0O+BwCw/yJIlfpRJkZ7+BjW4Qk6tsgpXr6Bd6nlSZjsx2ZLbPpJCcVRaNRhiQaBwns6bCTCWpbBbWEspSULb3X7lYZKcCRB7KXTSFY1pgX1K8NQju57o0gpWMmaAFDiigXiEsQ3xdX92LQLxi0Y8gOUGtcJ8XpzMq/YKcD+ya+A5eN/3mAmvEOcjDodutifwEoNvLeAfXaGicZ7het/kem/ck9XJ8EuGxVYa3WjBC6HySmuf3/FD/o9zsdKkTl9nFI35x3BHbG2RBWmvtSI3TltT9zQsQ+1SaJ3sutdGuxzefc/momS3cEdWNxsd0u9f6QWcfsD0zvABAA1K83mPMnB8bhv64FAAD4/dSlTwAAfx49m/1mfpxHy4UDAAUBABCAdkMYNbsMMwXWOp98oG/COH4jbVfpD+k7RHan/Cxh01fDkajA+3k2z+AILuG5HK8pEui+wsAD+KlFbkY+frbIyhqKo+xWaqqnUFiF7DXn0MCoVuapUREfygTy3kBh4baHi43Z9XaMNx72dyA/Gfc3dp8FsC/RBWPaEzJ56Wp9sWhcy4Y+NNc5NZ/5sDSTYQbs3NrY3UdXpTZjIOX6D62+qt9SEjM1xCh3iK++t9EA8WpbF7JuLEg9EJ9/Cwzch4PcjZtyHEfyMO67p+u4zmnA1y8a0PyHgQL5MIWDFMaXK4dNa775y9ptk0cTKnkbAOAPPHVlej6GDWT3qtMhEpKDpOccqo/fzXSHK7zrCFGfI91p1lEavjlaHSaOMRdOjjUTCY4zDKZTeC9qHa+b5k5JN73KkU4GPWi0dcvilxkpDrGY/zrIl5FDnV+23UwcrlugI8wXz5E+rDZHWe8AR1vtXMe4shsc69K+6jgXDy2nCIcR63gnJtMpmc2+h0Umc86hBSBzASxkRTcWiTTeS3xq6G4PYpY+W8C5jEnpe3gH/rdI7M0XkRi73OrniCwuh6qtwupr/JE+Pv5hyJEO0yEPeCloHVN7pamdz6kNjVUHHFrJA3YjN2DCPxbVFIur0PjWcf1+0kvzkVxcnX0ax2MUJCUIKNnN/CdP62NyiUb2pAflfpNHxJJ4Z96Q730VcGvl5uKh4xD4QZlFnjOe6SY3YUzEEWyRov7UmumZ9UXOBt5I3euBzxnBaDYm7T0lQcFNVDOj+eIcRB0LKWhC+TJkz9j7z3yQbwzE4ROQEeEoUEgCzo/PKoIDGWdFKQRIPIiIaEDiFKUS2ahIMgxDFEOKVMiNKKcRhUQiAYlQvBdxAU62WooOiaHSXEEg8WOpBAt7vyOPhJi3ul4gjlfvdgdEZCUujlhtqQRTOo0KSI/1NCL+kHwWO/sLg5FCmL0q4cUz9mIkfALDuZcueLicts53aDgbosVIQoSaqce7i4rBLcTedGPegYGbGBMVJENDF7ToybBQLMEikDecKxkGK0rQYrqIFHTEbOD7yCchcTRJe+JzI7vTGA53FVNg0wVU4NUzVHE81ltJFhBIiGZrEeQdafo9d7KentkvGUE6RUZTtuhFOqPZLyKQBGXRe8LnbezlXrnZjG/PSN+K5jtcfZ0A7b00HJHYe1P2hRhLZXXJe5SeVM9I0iNnMhE627CMd8Ah1Exr0V6CmXm2dxrzxRXWXsdrNrtJl35rdHpAd022rMIgg9eMY6Qd3TtDta1HgYbhkFhA4gojLmSQFUwFuUtSoBEMV1TsUAPtqySnZj4sOB3ip/lyF+B6pB+N5XglU+YsWNrGynbWbEDZsuPEmQtXCG7cefDkBcmbD19+/AUIFCRYiFAoYcJFiBIvARoGFg5eIoIkyVKkSpOOCJSBhIyCKlOWbCf/olJpumFatuNGKgvv+bZ29g6OTs4urm7uCIMFHJ5AzFcEgnYteesVjo/PECDCSJ7w80k9RIiRIEV2JH/5Ubbmqp/HSb0S3f/AY9tPL3RefYU1G7z5DmvodS7XVNdtd17aD58v1QRvPF+urezdSLvMu1HwyvM8V962yLagOwsKCo4r6EhBgwUdOtDgQCcKur9G9FZ2sexHRi0NSYE02yLJ5omTm0RJKcLEEKRb+LHBC3PBDVkS3aU4kqLA4HgFKPROKfBEYHsJYPkHmb7MY/gpoLtcobnMdzTzHL7kOl6OE4TR1syywpJpeVSrABQTPLLZiWT6zDC0gDqJOlfSdSNNq5aq1VJQklUmKVYIMhNl38DL0cBJghWJEUDQAhMEmRHPd4rjjVjcFANGIyxRnBfJPRHBKoYzygijP6DoWCi9Ibj7P1fAgHDzfD0TuubuAeJ4v44q1IYid3Be1RklGx/iFRCuE3s8AUcHGF1OI7udwJwntqcJNLjicQk5pY8bRM6To3UTfLtVvrufre/mZ0fdUJcjh48YN2GTwJTsmFHjLc+ODDkSyKOQ4SdmIiZnxbFAwL8KKOGgY10C7afQEVITnARU4jEq0ahg+sZ+/Itfq6YbZaedPoI3ugN8V8nGxnY7JOx2Z5hodiQhfp78/OkTrK2P8LUhPxkcql5PKB1HhDPv1otiK2ydMHqBYgAJghLkprtc6OIUVxl5xJ1hBc4lUb3OAxVbJ2qqWwAAAA=="
+                    },
+                    "requestId": "86304.8",
+                    "timestamp": 9069.646739,
+                    "type": "Font",
+                    "wallTime": 1776829898.454059
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.resourceChangedPriority",
+                "params": {
+                    "newPriority": "High",
+                    "requestId": "86304.13",
+                    "timestamp": 9069.66332
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Page.domContentEventFired",
+                "params": {
+                    "timestamp": 9069.672707
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "parser",
+                        "url": "https://browserleaks.com/css/style.css?v=57520745"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": false,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cdefs/%3E%3Cpath fill='none' d='M0 0h24v24H0V0z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3Cpath d='M20 4h-3.17l-1.24-1.35c-.37-.41-.91-.65-1.47-.65H9.88c-.56 0-1.1.24-1.48.65L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-8 13c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z'/%3E%3C/svg%3E"
+                    },
+                    "requestId": "86304.18",
+                    "timestamp": 9069.674033,
+                    "type": "Image",
+                    "wallTime": 1776829898.481351
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestServedFromCache",
+                "params": {
+                    "requestId": "86304.18"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": false,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.18",
+                    "response": {
+                        "charset": "",
+                        "connectionId": 0,
+                        "connectionReused": false,
+                        "encodedDataLength": 0,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "Content-Type": "image/svg+xml"
+                        },
+                        "mimeType": "image/svg+xml",
+                        "protocol": "data",
+                        "securityState": "unknown",
+                        "status": 200,
+                        "statusText": "OK",
+                        "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cdefs/%3E%3Cpath fill='none' d='M0 0h24v24H0V0z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3Cpath d='M20 4h-3.17l-1.24-1.35c-.37-.41-.91-.65-1.47-.65H9.88c-.56 0-1.1.24-1.48.65L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-8 13c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z'/%3E%3C/svg%3E"
+                    },
+                    "timestamp": 9069.674084,
+                    "type": "Image"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 390,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.18",
+                    "timestamp": 9069.674089
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 0,
+                    "requestId": "86304.18",
+                    "timestamp": 9069.674091
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": false,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.8",
+                    "response": {
+                        "charset": "",
+                        "connectionId": 0,
+                        "connectionReused": false,
+                        "encodedDataLength": 0,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "Content-Type": "font/woff2"
+                        },
+                        "mimeType": "font/woff2",
+                        "protocol": "data",
+                        "securityState": "unknown",
+                        "status": 200,
+                        "statusText": "OK",
+                        "url": "data:font/woff2;base64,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"
+                    },
+                    "timestamp": 9069.676237,
+                    "type": "Font"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 10024,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.8",
+                    "timestamp": 9069.676289
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 10024,
+                    "requestId": "86304.8",
+                    "timestamp": 9069.676357
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 8,
+                        "lineNumber": 226,
+                        "type": "parser",
+                        "url": "https://browserleaks.com/webgl"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "https://browserleaks.com/webgl",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "Medium",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "https://browserleaks.com/manifest.json?v=39295881"
+                    },
+                    "requestId": "86304.19",
+                    "timestamp": 9069.683843,
+                    "type": "Manifest",
+                    "wallTime": 1776829898.491146
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://browserleaks.com"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "cache-control": "public,max-age=2592000,immutable",
+                        "content-length": "16224",
+                        "content-type": "image/png",
+                        "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                        "etag": "\"692edb48-3f60\"",
+                        "last-modified": "Tue, 02 Dec 2025 12:27:52 GMT",
+                        "referrer-policy": "same-origin",
+                        "server": "nginx",
+                        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                        "x-content-type-options": "nosniff",
+                        "x-frame-options": "SAMEORIGIN",
+                        "x-ua-compatible": "IE=Edge,chrome=1"
+                    },
+                    "requestId": "86304.13",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": true,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.13",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 296,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "cache-control": "public,max-age=2592000,immutable",
+                            "content-length": "16224",
+                            "content-type": "image/png",
+                            "date": "Wed, 22 Apr 2026 03:51:39 GMT",
+                            "etag": "\"692edb48-3f60\"",
+                            "last-modified": "Tue, 02 Dec 2025 12:27:52 GMT",
+                            "referrer-policy": "same-origin",
+                            "server": "nginx",
+                            "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                            "x-content-type-options": "nosniff",
+                            "x-frame-options": "SAMEORIGIN",
+                            "x-ua-compatible": "IE=Edge,chrome=1"
+                        },
+                        "mimeType": "image/png",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[64:ff9b::68ec:4537]",
+                        "remotePort": 443,
+                        "responseTime": 1776829898545.8,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E8",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.browserleaks.com",
+                                "*.browserleaks.org",
+                                "browserleaks.com"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "browserleaks.com",
+                            "validFrom": 1775651961,
+                            "validTo": 1783427960
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 103.135,
+                            "receiveHeadersStart": 103.02,
+                            "requestTime": 9069.635472,
+                            "sendEnd": 0.802,
+                            "sendStart": 0.318,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://browserleaks.com/img/logo.png?v=39295881"
+                    },
+                    "timestamp": 9069.740179,
+                    "type": "Image"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 16224,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.13",
+                    "timestamp": 9069.740841
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 16242,
+                    "requestId": "86304.13",
+                    "timestamp": 9069.741365
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 16538,
+                    "requestId": "86304.13",
+                    "timestamp": 9069.740147
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Page.loadEventFired",
+                "params": {
+                    "timestamp": 9069.741425
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Page.frameStoppedLoading",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://browserleaks.com/webgl",
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "other"
+                    },
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "https://browserleaks.com/webgl",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "High",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "same-origin",
+                        "url": "https://browserleaks.com/favicon.ico"
+                    },
+                    "requestId": "86304.20",
+                    "timestamp": 9069.744371,
+                    "type": "Other",
+                    "wallTime": 1776829898.551674
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9069.744819
+                    },
+                    "headers": {
+                        ":authority": "browserleaks.com",
+                        ":method": "GET",
+                        ":path": "/favicon.ico",
+                        ":scheme": "https",
+                        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "u=1, i",
+                        "referer": "https://browserleaks.com/webgl",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "image",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "86304.20",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://browserleaks.com"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "cache-control": "public,max-age=2592000,immutable",
+                        "content-length": "538",
+                        "content-type": "image/x-icon",
+                        "date": "Wed, 22 Apr 2026 03:51:40 GMT",
+                        "etag": "\"692edb48-21a\"",
+                        "last-modified": "Tue, 02 Dec 2025 12:27:52 GMT",
+                        "referrer-policy": "same-origin",
+                        "server": "nginx",
+                        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                        "x-content-type-options": "nosniff",
+                        "x-frame-options": "SAMEORIGIN",
+                        "x-ua-compatible": "IE=Edge,chrome=1"
+                    },
+                    "requestId": "86304.20",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9069.684552
+                    },
+                    "headers": {
+                        ":authority": "browserleaks.com",
+                        ":method": "GET",
+                        ":path": "/manifest.json?v=39295881",
+                        ":scheme": "https",
+                        "accept": "*/*",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "u=2",
+                        "referer": "https://browserleaks.com/webgl",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "manifest",
+                        "sec-fetch-mode": "cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "86304.19",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": true,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.20",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 295,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "cache-control": "public,max-age=2592000,immutable",
+                            "content-length": "538",
+                            "content-type": "image/x-icon",
+                            "date": "Wed, 22 Apr 2026 03:51:40 GMT",
+                            "etag": "\"692edb48-21a\"",
+                            "last-modified": "Tue, 02 Dec 2025 12:27:52 GMT",
+                            "referrer-policy": "same-origin",
+                            "server": "nginx",
+                            "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                            "x-content-type-options": "nosniff",
+                            "x-frame-options": "SAMEORIGIN",
+                            "x-ua-compatible": "IE=Edge,chrome=1"
+                        },
+                        "mimeType": "image/x-icon",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[64:ff9b::68ec:4537]",
+                        "remotePort": 443,
+                        "responseTime": 1776829898658.915,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E8",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.browserleaks.com",
+                                "*.browserleaks.org",
+                                "browserleaks.com"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "browserleaks.com",
+                            "validFrom": 1775651961,
+                            "validTo": 1783427960
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 106.858,
+                            "receiveHeadersStart": 106.797,
+                            "requestTime": 9069.744819,
+                            "sendEnd": 0.868,
+                            "sendStart": 0.234,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://browserleaks.com/favicon.ico"
+                    },
+                    "timestamp": 9069.853104,
+                    "type": "Other"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 538,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.20",
+                    "timestamp": 9069.853147
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 547,
+                    "requestId": "86304.20",
+                    "timestamp": 9069.853668
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 842,
+                    "requestId": "86304.20",
+                    "timestamp": 9069.852458
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://browserleaks.com"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "cache-control": "public,max-age=2592000,immutable",
+                        "content-encoding": "gzip",
+                        "content-type": "application/json",
+                        "date": "Wed, 22 Apr 2026 03:51:40 GMT",
+                        "etag": "W/\"692edb48-18f\"",
+                        "last-modified": "Tue, 02 Dec 2025 12:27:52 GMT",
+                        "referrer-policy": "same-origin",
+                        "server": "nginx",
+                        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                        "x-content-type-options": "nosniff",
+                        "x-frame-options": "SAMEORIGIN",
+                        "x-ua-compatible": "IE=Edge,chrome=1"
+                    },
+                    "requestId": "86304.19",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "42293B95CEB5E56A888ADC6699810333",
+                    "hasExtraInfo": true,
+                    "loaderId": "9E123B2EB31A96A90EB0ECCA1526F102",
+                    "requestId": "86304.19",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 154,
+                        "connectionReused": false,
+                        "encodedDataLength": 296,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "cache-control": "public,max-age=2592000,immutable",
+                            "content-encoding": "gzip",
+                            "content-type": "application/json",
+                            "date": "Wed, 22 Apr 2026 03:51:40 GMT",
+                            "etag": "W/\"692edb48-18f\"",
+                            "last-modified": "Tue, 02 Dec 2025 12:27:52 GMT",
+                            "referrer-policy": "same-origin",
+                            "server": "nginx",
+                            "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+                            "x-content-type-options": "nosniff",
+                            "x-frame-options": "SAMEORIGIN",
+                            "x-ua-compatible": "IE=Edge,chrome=1"
+                        },
+                        "mimeType": "application/json",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[64:ff9b::68ec:4537]",
+                        "remotePort": 443,
+                        "responseTime": 1776829898756.637,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E8",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.browserleaks.com",
+                                "*.browserleaks.org",
+                                "browserleaks.com"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "browserleaks.com",
+                            "validFrom": 1775651961,
+                            "validTo": 1783427960
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": 168.446,
+                            "connectStart": 0.353,
+                            "dnsEnd": 0.353,
+                            "dnsStart": 0.35,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 264.867,
+                            "receiveHeadersStart": 264.783,
+                            "requestTime": 9069.684552,
+                            "sendEnd": 168.737,
+                            "sendStart": 168.629,
+                            "sslEnd": 168.44,
+                            "sslStart": 24.232,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://browserleaks.com/manifest.json?v=39295881"
+                    },
+                    "timestamp": 9069.950897,
+                    "type": "Manifest"
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 399,
+                    "encodedDataLength": 0,
+                    "requestId": "86304.19",
+                    "timestamp": 9069.950934
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 184,
+                    "requestId": "86304.19",
+                    "timestamp": 9069.951252
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 480,
+                    "requestId": "86304.19",
+                    "timestamp": 9069.950377
+                }
+            },
+            "webview": "42293B95CEB5E56A888ADC6699810333"
+        }
+    ]
+}

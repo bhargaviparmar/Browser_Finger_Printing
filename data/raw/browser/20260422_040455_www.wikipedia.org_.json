@@ -1,0 +1,2662 @@
+{
+    "timestamp": "2026-04-22T04:04:55.793526+00:00",
+    "url": "https://www.wikipedia.org/",
+    "page_title": "Wikipedia",
+    "fingerprint_signals": {
+        "colorDepth": 24,
+        "cookieEnabled": true,
+        "deviceMemory": 4,
+        "doNotTrack": null,
+        "hardwareConcurrency": 4,
+        "language": "en-US",
+        "languages": [
+            "en-US",
+            "en"
+        ],
+        "mimeTypesLength": 2,
+        "pixelDepth": 24,
+        "platform": "Linux x86_64",
+        "pluginsLength": 5,
+        "screenHeight": 922,
+        "screenWidth": 1920,
+        "timezone": "America/New_York",
+        "touchPoints": 0,
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+        "webdriver": true
+    },
+    "canvas_fingerprint": "data:image/png;base64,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",
+    "webgl_info": null,
+    "performance_logs": [
+        {
+            "message": {
+                "method": "Page.frameStartedNavigating",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "navigationType": "differentDocument",
+                    "url": "https://www.wikipedia.org/"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Page.frameStartedLoading",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://www.wikipedia.org/",
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "other"
+                    },
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Upgrade-Insecure-Requests": "1",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "VeryHigh",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "requestId": "1C7EB72714423142B00AB52A66621725",
+                    "timestamp": 9858.50911,
+                    "type": "Document",
+                    "wallTime": 1776830687.316404
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [],
+                    "connectTiming": {
+                        "requestTime": 9858.51022
+                    },
+                    "headers": {
+                        ":authority": "www.wikipedia.org",
+                        ":method": "GET",
+                        ":path": "/",
+                        ":scheme": "https",
+                        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "priority": "u=0, i",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "document",
+                        "sec-fetch-mode": "navigate",
+                        "sec-fetch-site": "none",
+                        "sec-fetch-user": "?1",
+                        "upgrade-insecure-requests": "1",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "1C7EB72714423142B00AB52A66621725",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasExtraInfo": true,
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "requestId": "1C7EB72714423142B00AB52A66621725",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": false,
+                        "encodedDataLength": 1314,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "age": "62044",
+                            "cache-control": "s-maxage=86400, must-revalidate, max-age=3600",
+                            "content-encoding": "gzip",
+                            "content-length": "22341",
+                            "content-type": "text/html",
+                            "date": "Tue, 21 Apr 2026 10:50:44 GMT",
+                            "etag": "W/\"1691b-64ef8a2d52ec0\"",
+                            "last-modified": "Wed, 08 Apr 2026 20:20:51 GMT",
+                            "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                            "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                            "server": "ATS/9.2.13",
+                            "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                            "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                            "x-cache": "cp3069 miss, cp3069 hit/4278143",
+                            "x-cache-status": "hit-front",
+                            "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                            "x-request-id": "492b2b00-8f49-4c96-a38d-5bf7ec5977ed"
+                        },
+                        "mimeType": "text/html",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[2a02:ec80:300:ed1a::1]",
+                        "remotePort": 443,
+                        "responseTime": 1776830687468.255,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E7",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.m.mediawiki.org",
+                                "*.m.wikibooks.org",
+                                "*.m.wikidata.org",
+                                "*.m.wikimedia.org",
+                                "*.m.wikinews.org",
+                                "*.m.wikipedia.org",
+                                "*.m.wikiquote.org",
+                                "*.m.wikisource.org",
+                                "*.m.wikiversity.org",
+                                "*.m.wikivoyage.org",
+                                "*.m.wiktionary.org",
+                                "*.mediawiki.org",
+                                "*.planet.wikimedia.org",
+                                "*.wikibooks.org",
+                                "*.wikidata.org",
+                                "*.wikifunctions.org",
+                                "*.wikimedia.org",
+                                "*.wikimediafoundation.org",
+                                "*.wikinews.org",
+                                "*.wikipedia.org",
+                                "*.wikiquote.org",
+                                "*.wikisource.org",
+                                "*.wikiversity.org",
+                                "*.wikivoyage.org",
+                                "*.wiktionary.org",
+                                "*.wmfusercontent.org",
+                                "mediawiki.org",
+                                "w.wiki",
+                                "wikibooks.org",
+                                "wikidata.org",
+                                "wikifunctions.org",
+                                "wikimedia.org",
+                                "wikimediafoundation.org",
+                                "wikinews.org",
+                                "wikipedia.org",
+                                "wikiquote.org",
+                                "wikisource.org",
+                                "wikiversity.org",
+                                "wikivoyage.org",
+                                "wiktionary.org",
+                                "wmfusercontent.org"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "*.wikipedia.org",
+                            "validFrom": 1775595150,
+                            "validTo": 1783371149
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": 116.792,
+                            "connectStart": 51.665,
+                            "dnsEnd": 51.504,
+                            "dnsStart": 0,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 150.88,
+                            "receiveHeadersStart": 150.73,
+                            "requestTime": 9858.51022,
+                            "sendEnd": 117.2,
+                            "sendStart": 116.932,
+                            "sslEnd": 116.784,
+                            "sslStart": 74.122,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "timestamp": 9858.662517,
+                    "type": "Document"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://wikipedia.org"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "age": "62044",
+                        "cache-control": "s-maxage=86400, must-revalidate, max-age=3600",
+                        "content-encoding": "gzip",
+                        "content-length": "22341",
+                        "content-type": "text/html",
+                        "date": "Tue, 21 Apr 2026 10:50:44 GMT",
+                        "etag": "W/\"1691b-64ef8a2d52ec0\"",
+                        "last-modified": "Wed, 08 Apr 2026 20:20:51 GMT",
+                        "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                        "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                        "server": "ATS/9.2.13",
+                        "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                        "set-cookie": "WMF-Last-Access=22-Apr-2026;Path=/;HttpOnly;secure;Expires=Sun, 24 May 2026 00:00:00 GMT\nWMF-Last-Access-Global=22-Apr-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 24 May 2026 00:00:00 GMT\nGeoIP=GB:ENG:Leytonstone:51.57:0.01:v4; Path=/; secure; Domain=.wikipedia.org\nNetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600\nWMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 22 Apr 2027 00:00:00 GMT",
+                        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                        "x-cache": "cp3069 miss, cp3069 hit/4278143",
+                        "x-cache-status": "hit-front",
+                        "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                        "x-request-id": "492b2b00-8f49-4c96-a38d-5bf7ec5977ed"
+                    },
+                    "requestId": "1C7EB72714423142B00AB52A66621725",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Page.frameNavigated",
+                "params": {
+                    "frame": {
+                        "adFrameStatus": {
+                            "adFrameType": "none"
+                        },
+                        "crossOriginIsolatedContextType": "NotIsolated",
+                        "domainAndRegistry": "wikipedia.org",
+                        "gatedAPIFeatures": [],
+                        "id": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                        "loaderId": "1C7EB72714423142B00AB52A66621725",
+                        "mimeType": "text/html",
+                        "secureContextType": "Secure",
+                        "securityOrigin": "https://www.wikipedia.org",
+                        "securityOriginDetails": {
+                            "isLocalhost": false
+                        },
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "type": "Navigation"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.policyUpdated",
+                "params": {}
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 92443,
+                    "encodedDataLength": 0,
+                    "requestId": "1C7EB72714423142B00AB52A66621725",
+                    "timestamp": 9858.668019
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://www.wikipedia.org/",
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 258,
+                        "lineNumber": 30,
+                        "type": "parser",
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "https://www.wikipedia.org/",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "Medium",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png"
+                    },
+                    "requestId": "94048.2",
+                    "timestamp": 9858.669065,
+                    "type": "Image",
+                    "wallTime": 1776830687.476368
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://www.wikipedia.org/",
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 65,
+                        "lineNumber": 877,
+                        "type": "parser",
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "redirectHasExtraInfo": false,
+                    "renderBlockingBehavior": "InBodyParserBlocking",
+                    "request": {
+                        "headers": {
+                            "Referer": "https://www.wikipedia.org/",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "Medium",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/index-a9b103e1fc.js"
+                    },
+                    "requestId": "94048.3",
+                    "timestamp": 9858.669325,
+                    "type": "Script",
+                    "wallTime": 1776830687.476622
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://www.wikipedia.org/",
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 66,
+                        "lineNumber": 878,
+                        "type": "parser",
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "redirectHasExtraInfo": false,
+                    "renderBlockingBehavior": "InBodyParserBlocking",
+                    "request": {
+                        "headers": {
+                            "Referer": "https://www.wikipedia.org/",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "Medium",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/gt-ie9-507b16b6be.js"
+                    },
+                    "requestId": "94048.4",
+                    "timestamp": 9858.669371,
+                    "type": "Script",
+                    "wallTime": 1776830687.476665
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1779642843.468395,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 26,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1779642843.46854,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access-Global",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 33,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": -1,
+                                "httpOnly": false,
+                                "name": "GeoIP",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": true,
+                                "size": 37,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "GB:ENG:Leytonstone:51.57:0.01:v4"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1776834287.468581,
+                                "httpOnly": false,
+                                "name": "NetworkProbeLimit",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 22,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "0.001"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1808414043.468594,
+                                "httpOnly": true,
+                                "name": "WMF-Uniq",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 72,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe"
+                            },
+                            "exemptionReason": "None"
+                        }
+                    ],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9858.674077
+                    },
+                    "headers": {
+                        ":authority": "www.wikipedia.org",
+                        ":method": "GET",
+                        ":path": "/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png",
+                        ":scheme": "https",
+                        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "cookie": "WMF-Last-Access=22-Apr-2026; WMF-Last-Access-Global=22-Apr-2026; GeoIP=GB:ENG:Leytonstone:51.57:0.01:v4; NetworkProbeLimit=0.001; WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe",
+                        "priority": "u=2, i",
+                        "referer": "https://www.wikipedia.org/",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "image",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "94048.2",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1779642843.468395,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 26,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1779642843.46854,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access-Global",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 33,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": -1,
+                                "httpOnly": false,
+                                "name": "GeoIP",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": true,
+                                "size": 37,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "GB:ENG:Leytonstone:51.57:0.01:v4"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1776834287.468581,
+                                "httpOnly": false,
+                                "name": "NetworkProbeLimit",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 22,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "0.001"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1808414043.468594,
+                                "httpOnly": true,
+                                "name": "WMF-Uniq",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 72,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe"
+                            },
+                            "exemptionReason": "None"
+                        }
+                    ],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9858.674324
+                    },
+                    "headers": {
+                        ":authority": "www.wikipedia.org",
+                        ":method": "GET",
+                        ":path": "/portal/wikipedia.org/assets/js/index-a9b103e1fc.js",
+                        ":scheme": "https",
+                        "accept": "*/*",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "cookie": "WMF-Last-Access=22-Apr-2026; WMF-Last-Access-Global=22-Apr-2026; GeoIP=GB:ENG:Leytonstone:51.57:0.01:v4; NetworkProbeLimit=0.001; WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe",
+                        "priority": "u=2",
+                        "referer": "https://www.wikipedia.org/",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "script",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "94048.3",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1779642843.468395,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 26,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1779642843.46854,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access-Global",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 33,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": -1,
+                                "httpOnly": false,
+                                "name": "GeoIP",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": true,
+                                "size": 37,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "GB:ENG:Leytonstone:51.57:0.01:v4"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1776834287.468581,
+                                "httpOnly": false,
+                                "name": "NetworkProbeLimit",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 22,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "0.001"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1808414043.468594,
+                                "httpOnly": true,
+                                "name": "WMF-Uniq",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 72,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe"
+                            },
+                            "exemptionReason": "None"
+                        }
+                    ],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9858.677008
+                    },
+                    "headers": {
+                        ":authority": "www.wikipedia.org",
+                        ":method": "GET",
+                        ":path": "/portal/wikipedia.org/assets/js/gt-ie9-507b16b6be.js",
+                        ":scheme": "https",
+                        "accept": "*/*",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "cookie": "WMF-Last-Access=22-Apr-2026; WMF-Last-Access-Global=22-Apr-2026; GeoIP=GB:ENG:Leytonstone:51.57:0.01:v4; NetworkProbeLimit=0.001; WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe",
+                        "priority": "u=2",
+                        "referer": "https://www.wikipedia.org/",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "script",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "94048.4",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 23673,
+                    "requestId": "1C7EB72714423142B00AB52A66621725",
+                    "timestamp": 9858.666918
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1779642843.468395,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 26,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1779642843.46854,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access-Global",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 33,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": -1,
+                                "httpOnly": false,
+                                "name": "GeoIP",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": true,
+                                "size": 37,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "GB:ENG:Leytonstone:51.57:0.01:v4"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1776834287.468581,
+                                "httpOnly": false,
+                                "name": "NetworkProbeLimit",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 22,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "0.001"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1808414043.468594,
+                                "httpOnly": true,
+                                "name": "WMF-Uniq",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 72,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe"
+                            },
+                            "exemptionReason": "None"
+                        }
+                    ],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9858.683077
+                    },
+                    "headers": {
+                        ":authority": "www.wikipedia.org",
+                        ":method": "GET",
+                        ":path": "/portal/wikipedia.org/assets/img/sprite-e49fbf32.svg",
+                        ":scheme": "https",
+                        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "cookie": "WMF-Last-Access=22-Apr-2026; WMF-Last-Access-Global=22-Apr-2026; GeoIP=GB:ENG:Leytonstone:51.57:0.01:v4; NetworkProbeLimit=0.001; WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe",
+                        "priority": "i",
+                        "referer": "https://www.wikipedia.org/",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "image",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "94048.8",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1779642843.468395,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 26,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1779642843.46854,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access-Global",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 33,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": -1,
+                                "httpOnly": false,
+                                "name": "GeoIP",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": true,
+                                "size": 37,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "GB:ENG:Leytonstone:51.57:0.01:v4"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1776834287.468581,
+                                "httpOnly": false,
+                                "name": "NetworkProbeLimit",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 22,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "0.001"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1808414043.468594,
+                                "httpOnly": true,
+                                "name": "WMF-Uniq",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 72,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe"
+                            },
+                            "exemptionReason": "None"
+                        }
+                    ],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9858.688856
+                    },
+                    "headers": {
+                        ":authority": "www.wikipedia.org",
+                        ":method": "GET",
+                        ":path": "/portal/wikipedia.org/assets/img/Wikinews-logo_sister.png",
+                        ":scheme": "https",
+                        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "cookie": "WMF-Last-Access=22-Apr-2026; WMF-Last-Access-Global=22-Apr-2026; GeoIP=GB:ENG:Leytonstone:51.57:0.01:v4; NetworkProbeLimit=0.001; WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAAAAFvd9HYRjgSvQ-BCvT2uh1loCOG82jpPn6Xe",
+                        "priority": "i",
+                        "referer": "https://www.wikipedia.org/",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "image",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "94048.9",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://wikipedia.org"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "access-control-allow-origin": "*",
+                        "age": "79159",
+                        "cache-control": "s-maxage=86400, max-age=86400",
+                        "content-length": "15829",
+                        "content-type": "image/png",
+                        "date": "Tue, 21 Apr 2026 06:05:29 GMT",
+                        "etag": "\"3dd5-64df1c7836c80\"",
+                        "expires": "Tue, 20 Apr 2027 06:29:33 GMT",
+                        "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                        "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                        "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                        "server": "ATS/9.2.13",
+                        "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                        "set-cookie": "WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAEBAFvdnhURmgPiAu0rM5yGCoEJSrP-yvS0x9wG;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 22 Apr 2027 00:00:00 GMT",
+                        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                        "x-cache": "cp3069 hit, cp3069 hit/31461",
+                        "x-cache-status": "hit-front",
+                        "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                        "x-request-id": "3f5f313a-479e-4be0-beca-52ebe4a26ea4"
+                    },
+                    "requestId": "94048.2",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://wikipedia.org"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "access-control-allow-origin": "*",
+                        "age": "49245",
+                        "cache-control": "s-maxage=86400, max-age=86400",
+                        "content-encoding": "gzip",
+                        "content-length": "7963",
+                        "content-type": "text/javascript",
+                        "date": "Tue, 21 Apr 2026 14:24:03 GMT",
+                        "etag": "W/\"56e9-64ef8a2d52ec0\"",
+                        "expires": "Tue, 20 Apr 2027 15:15:09 GMT",
+                        "last-modified": "Wed, 08 Apr 2026 20:20:51 GMT",
+                        "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                        "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                        "server": "ATS/9.2.13",
+                        "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                        "set-cookie": "WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAEBAFvdalKzo_nbhH4A92HqFc3UknXoFmc0xjRV;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 22 Apr 2027 00:00:00 GMT",
+                        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                        "x-cache": "cp3069 hit, cp3069 hit/35043",
+                        "x-cache-status": "hit-front",
+                        "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                        "x-request-id": "eb25ffb2-1c87-4d8f-81ad-fc1dc9d9672c"
+                    },
+                    "requestId": "94048.3",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://wikipedia.org"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "access-control-allow-origin": "*",
+                        "age": "78665",
+                        "cache-control": "s-maxage=86400, max-age=86400",
+                        "content-length": "580",
+                        "content-type": "text/javascript",
+                        "date": "Tue, 21 Apr 2026 06:13:43 GMT",
+                        "etag": "\"244-64df1c7836c80\"",
+                        "expires": "Tue, 20 Apr 2027 08:11:37 GMT",
+                        "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                        "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                        "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                        "server": "ATS/9.2.13",
+                        "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                        "set-cookie": "WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAEBAFvdobm0KOLD3ssWb_NYFo4xX2cbfOSvFsaa;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 22 Apr 2027 00:00:00 GMT",
+                        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                        "x-cache": "cp3069 hit, cp3069 hit/60783",
+                        "x-cache-status": "hit-front",
+                        "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                        "x-request-id": "60154ef3-ee7c-46e7-8bb6-fcff3ae5b188"
+                    },
+                    "requestId": "94048.4",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://wikipedia.org"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "access-control-allow-origin": "*",
+                        "age": "75778",
+                        "cache-control": "s-maxage=86400, max-age=86400",
+                        "content-encoding": "gzip",
+                        "content-length": "18278",
+                        "content-type": "image/svg+xml",
+                        "date": "Tue, 21 Apr 2026 07:01:50 GMT",
+                        "etag": "W/\"c7f6-64df1c7836c80\"",
+                        "expires": "Wed, 21 Apr 2027 07:01:50 GMT",
+                        "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                        "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                        "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                        "server": "ATS/9.2.13",
+                        "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                        "set-cookie": "WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAEBAFvdrWTAt3a2NXPosor_F_V1qLF_2OIhBqpR;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 22 Apr 2027 00:00:00 GMT",
+                        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                        "x-cache": "cp3069 miss, cp3069 hit/55017",
+                        "x-cache-status": "hit-front",
+                        "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                        "x-request-id": "d181a00e-a27f-4ea9-b495-15ad031f2621"
+                    },
+                    "requestId": "94048.8",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://wikipedia.org"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "access-control-allow-origin": "*",
+                        "age": "77564",
+                        "cache-control": "s-maxage=86400, max-age=86400",
+                        "content-length": "2066",
+                        "content-type": "image/png",
+                        "date": "Tue, 21 Apr 2026 06:32:04 GMT",
+                        "etag": "\"812-64df1c7836c80\"",
+                        "expires": "Wed, 21 Apr 2027 06:32:04 GMT",
+                        "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                        "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                        "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                        "server": "ATS/9.2.13",
+                        "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                        "set-cookie": "WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAEBAFvd0EUdA_9PA9Iyj4UfLeakyoUrt9Wwa913;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 22 Apr 2027 00:00:00 GMT",
+                        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                        "x-cache": "cp3069 hit, cp3069 hit/28176",
+                        "x-cache-status": "hit-front",
+                        "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                        "x-request-id": "95f658de-4d6d-44fa-a8ce-b8cf289cd129"
+                    },
+                    "requestId": "94048.9",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://www.wikipedia.org/",
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 74,
+                        "lineNumber": 877,
+                        "type": "parser",
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "https://www.wikipedia.org/",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/sprite-e49fbf32.svg"
+                    },
+                    "requestId": "94048.8",
+                    "timestamp": 9858.681966,
+                    "type": "Image",
+                    "wallTime": 1776830687.489268
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://www.wikipedia.org/",
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "columnNumber": 74,
+                        "lineNumber": 877,
+                        "type": "parser",
+                        "url": "https://www.wikipedia.org/"
+                    },
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "https://www.wikipedia.org/",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "Low",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikinews-logo_sister.png"
+                    },
+                    "requestId": "94048.9",
+                    "timestamp": 9858.688253,
+                    "type": "Image",
+                    "wallTime": 1776830687.495553
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.resourceChangedPriority",
+                "params": {
+                    "newPriority": "High",
+                    "requestId": "94048.2",
+                    "timestamp": 9858.941578
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.resourceChangedPriority",
+                "params": {
+                    "newPriority": "High",
+                    "requestId": "94048.8",
+                    "timestamp": 9858.941596
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasExtraInfo": true,
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "requestId": "94048.2",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 965,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "access-control-allow-origin": "*",
+                            "age": "79159",
+                            "cache-control": "s-maxage=86400, max-age=86400",
+                            "content-length": "15829",
+                            "content-type": "image/png",
+                            "date": "Tue, 21 Apr 2026 06:05:29 GMT",
+                            "etag": "\"3dd5-64df1c7836c80\"",
+                            "expires": "Tue, 20 Apr 2027 06:29:33 GMT",
+                            "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                            "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                            "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                            "server": "ATS/9.2.13",
+                            "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                            "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                            "x-cache": "cp3069 hit, cp3069 hit/31461",
+                            "x-cache-status": "hit-front",
+                            "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                            "x-request-id": "3f5f313a-479e-4be0-beca-52ebe4a26ea4"
+                        },
+                        "mimeType": "image/png",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[2a02:ec80:300:ed1a::1]",
+                        "remotePort": 443,
+                        "responseTime": 1776830687531.382,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E7",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.m.mediawiki.org",
+                                "*.m.wikibooks.org",
+                                "*.m.wikidata.org",
+                                "*.m.wikimedia.org",
+                                "*.m.wikinews.org",
+                                "*.m.wikipedia.org",
+                                "*.m.wikiquote.org",
+                                "*.m.wikisource.org",
+                                "*.m.wikiversity.org",
+                                "*.m.wikivoyage.org",
+                                "*.m.wiktionary.org",
+                                "*.mediawiki.org",
+                                "*.planet.wikimedia.org",
+                                "*.wikibooks.org",
+                                "*.wikidata.org",
+                                "*.wikifunctions.org",
+                                "*.wikimedia.org",
+                                "*.wikimediafoundation.org",
+                                "*.wikinews.org",
+                                "*.wikipedia.org",
+                                "*.wikiquote.org",
+                                "*.wikisource.org",
+                                "*.wikiversity.org",
+                                "*.wikivoyage.org",
+                                "*.wiktionary.org",
+                                "*.wmfusercontent.org",
+                                "mediawiki.org",
+                                "w.wiki",
+                                "wikibooks.org",
+                                "wikidata.org",
+                                "wikifunctions.org",
+                                "wikimedia.org",
+                                "wikimediafoundation.org",
+                                "wikinews.org",
+                                "wikipedia.org",
+                                "wikiquote.org",
+                                "wikisource.org",
+                                "wikiversity.org",
+                                "wikivoyage.org",
+                                "wiktionary.org",
+                                "wmfusercontent.org"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "*.wikipedia.org",
+                            "validFrom": 1775595150,
+                            "validTo": 1783371149
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 50.2,
+                            "receiveHeadersStart": 50.001,
+                            "requestTime": 9858.674077,
+                            "sendEnd": 0.857,
+                            "sendStart": 0.472,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png"
+                    },
+                    "timestamp": 9858.945632,
+                    "type": "Image"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 15829,
+                    "encodedDataLength": 0,
+                    "requestId": "94048.2",
+                    "timestamp": 9858.945668
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 15847,
+                    "requestId": "94048.2",
+                    "timestamp": 9858.946514
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 16812,
+                    "requestId": "94048.2",
+                    "timestamp": 9858.726063
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasExtraInfo": true,
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "requestId": "94048.8",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 978,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "access-control-allow-origin": "*",
+                            "age": "75778",
+                            "cache-control": "s-maxage=86400, max-age=86400",
+                            "content-encoding": "gzip",
+                            "content-length": "18278",
+                            "content-type": "image/svg+xml",
+                            "date": "Tue, 21 Apr 2026 07:01:50 GMT",
+                            "etag": "W/\"c7f6-64df1c7836c80\"",
+                            "expires": "Wed, 21 Apr 2027 07:01:50 GMT",
+                            "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                            "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                            "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                            "server": "ATS/9.2.13",
+                            "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                            "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                            "x-cache": "cp3069 miss, cp3069 hit/55017",
+                            "x-cache-status": "hit-front",
+                            "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                            "x-request-id": "d181a00e-a27f-4ea9-b495-15ad031f2621"
+                        },
+                        "mimeType": "image/svg+xml",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[2a02:ec80:300:ed1a::1]",
+                        "remotePort": 443,
+                        "responseTime": 1776830687537.764,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E7",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.m.mediawiki.org",
+                                "*.m.wikibooks.org",
+                                "*.m.wikidata.org",
+                                "*.m.wikimedia.org",
+                                "*.m.wikinews.org",
+                                "*.m.wikipedia.org",
+                                "*.m.wikiquote.org",
+                                "*.m.wikisource.org",
+                                "*.m.wikiversity.org",
+                                "*.m.wikivoyage.org",
+                                "*.m.wiktionary.org",
+                                "*.mediawiki.org",
+                                "*.planet.wikimedia.org",
+                                "*.wikibooks.org",
+                                "*.wikidata.org",
+                                "*.wikifunctions.org",
+                                "*.wikimedia.org",
+                                "*.wikimediafoundation.org",
+                                "*.wikinews.org",
+                                "*.wikipedia.org",
+                                "*.wikiquote.org",
+                                "*.wikisource.org",
+                                "*.wikiversity.org",
+                                "*.wikivoyage.org",
+                                "*.wiktionary.org",
+                                "*.wmfusercontent.org",
+                                "mediawiki.org",
+                                "w.wiki",
+                                "wikibooks.org",
+                                "wikidata.org",
+                                "wikifunctions.org",
+                                "wikimedia.org",
+                                "wikimediafoundation.org",
+                                "wikinews.org",
+                                "wikipedia.org",
+                                "wikiquote.org",
+                                "wikisource.org",
+                                "wikiversity.org",
+                                "wikivoyage.org",
+                                "wiktionary.org",
+                                "wmfusercontent.org"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "*.wikipedia.org",
+                            "validFrom": 1775595150,
+                            "validTo": 1783371149
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 47.485,
+                            "receiveHeadersStart": 47.389,
+                            "requestTime": 9858.683077,
+                            "sendEnd": 1.832,
+                            "sendStart": 0.57,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/sprite-e49fbf32.svg"
+                    },
+                    "timestamp": 9858.946714,
+                    "type": "Image"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 51190,
+                    "encodedDataLength": 0,
+                    "requestId": "94048.8",
+                    "timestamp": 9858.946739
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 18296,
+                    "requestId": "94048.8",
+                    "timestamp": 9858.950598
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 19274,
+                    "requestId": "94048.8",
+                    "timestamp": 9858.732229
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasExtraInfo": true,
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "requestId": "94048.9",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 963,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "access-control-allow-origin": "*",
+                            "age": "77564",
+                            "cache-control": "s-maxage=86400, max-age=86400",
+                            "content-length": "2066",
+                            "content-type": "image/png",
+                            "date": "Tue, 21 Apr 2026 06:32:04 GMT",
+                            "etag": "\"812-64df1c7836c80\"",
+                            "expires": "Wed, 21 Apr 2027 06:32:04 GMT",
+                            "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                            "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                            "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                            "server": "ATS/9.2.13",
+                            "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                            "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                            "x-cache": "cp3069 hit, cp3069 hit/28176",
+                            "x-cache-status": "hit-front",
+                            "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                            "x-request-id": "95f658de-4d6d-44fa-a8ce-b8cf289cd129"
+                        },
+                        "mimeType": "image/png",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[2a02:ec80:300:ed1a::1]",
+                        "remotePort": 443,
+                        "responseTime": 1776830687539.71,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E7",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.m.mediawiki.org",
+                                "*.m.wikibooks.org",
+                                "*.m.wikidata.org",
+                                "*.m.wikimedia.org",
+                                "*.m.wikinews.org",
+                                "*.m.wikipedia.org",
+                                "*.m.wikiquote.org",
+                                "*.m.wikisource.org",
+                                "*.m.wikiversity.org",
+                                "*.m.wikivoyage.org",
+                                "*.m.wiktionary.org",
+                                "*.mediawiki.org",
+                                "*.planet.wikimedia.org",
+                                "*.wikibooks.org",
+                                "*.wikidata.org",
+                                "*.wikifunctions.org",
+                                "*.wikimedia.org",
+                                "*.wikimediafoundation.org",
+                                "*.wikinews.org",
+                                "*.wikipedia.org",
+                                "*.wikiquote.org",
+                                "*.wikisource.org",
+                                "*.wikiversity.org",
+                                "*.wikivoyage.org",
+                                "*.wiktionary.org",
+                                "*.wmfusercontent.org",
+                                "mediawiki.org",
+                                "w.wiki",
+                                "wikibooks.org",
+                                "wikidata.org",
+                                "wikifunctions.org",
+                                "wikimedia.org",
+                                "wikimediafoundation.org",
+                                "wikinews.org",
+                                "wikipedia.org",
+                                "wikiquote.org",
+                                "wikisource.org",
+                                "wikiversity.org",
+                                "wikivoyage.org",
+                                "wiktionary.org",
+                                "wmfusercontent.org"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "*.wikipedia.org",
+                            "validFrom": 1775595150,
+                            "validTo": 1783371149
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 43.64,
+                            "receiveHeadersStart": 43.557,
+                            "requestTime": 9858.688856,
+                            "sendEnd": 0.937,
+                            "sendStart": 0.237,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikinews-logo_sister.png"
+                    },
+                    "timestamp": 9858.950846,
+                    "type": "Image"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 2066,
+                    "encodedDataLength": 0,
+                    "requestId": "94048.9",
+                    "timestamp": 9858.950876
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 2075,
+                    "requestId": "94048.9",
+                    "timestamp": 9858.951226
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 3038,
+                    "requestId": "94048.9",
+                    "timestamp": 9858.733395
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasExtraInfo": true,
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "requestId": "94048.3",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 978,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "access-control-allow-origin": "*",
+                            "age": "49245",
+                            "cache-control": "s-maxage=86400, max-age=86400",
+                            "content-encoding": "gzip",
+                            "content-length": "7963",
+                            "content-type": "text/javascript",
+                            "date": "Tue, 21 Apr 2026 14:24:03 GMT",
+                            "etag": "W/\"56e9-64ef8a2d52ec0\"",
+                            "expires": "Tue, 20 Apr 2027 15:15:09 GMT",
+                            "last-modified": "Wed, 08 Apr 2026 20:20:51 GMT",
+                            "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                            "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                            "server": "ATS/9.2.13",
+                            "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                            "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                            "x-cache": "cp3069 hit, cp3069 hit/35043",
+                            "x-cache-status": "hit-front",
+                            "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                            "x-request-id": "eb25ffb2-1c87-4d8f-81ad-fc1dc9d9672c"
+                        },
+                        "mimeType": "text/javascript",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[2a02:ec80:300:ed1a::1]",
+                        "remotePort": 443,
+                        "responseTime": 1776830687533.477,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E7",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.m.mediawiki.org",
+                                "*.m.wikibooks.org",
+                                "*.m.wikidata.org",
+                                "*.m.wikimedia.org",
+                                "*.m.wikinews.org",
+                                "*.m.wikipedia.org",
+                                "*.m.wikiquote.org",
+                                "*.m.wikisource.org",
+                                "*.m.wikiversity.org",
+                                "*.m.wikivoyage.org",
+                                "*.m.wiktionary.org",
+                                "*.mediawiki.org",
+                                "*.planet.wikimedia.org",
+                                "*.wikibooks.org",
+                                "*.wikidata.org",
+                                "*.wikifunctions.org",
+                                "*.wikimedia.org",
+                                "*.wikimediafoundation.org",
+                                "*.wikinews.org",
+                                "*.wikipedia.org",
+                                "*.wikiquote.org",
+                                "*.wikisource.org",
+                                "*.wikiversity.org",
+                                "*.wikivoyage.org",
+                                "*.wiktionary.org",
+                                "*.wmfusercontent.org",
+                                "mediawiki.org",
+                                "w.wiki",
+                                "wikibooks.org",
+                                "wikidata.org",
+                                "wikifunctions.org",
+                                "wikimedia.org",
+                                "wikimediafoundation.org",
+                                "wikinews.org",
+                                "wikipedia.org",
+                                "wikiquote.org",
+                                "wikisource.org",
+                                "wikiversity.org",
+                                "wikivoyage.org",
+                                "wiktionary.org",
+                                "wmfusercontent.org"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "*.wikipedia.org",
+                            "validFrom": 1775595150,
+                            "validTo": 1783371149
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 51.945,
+                            "receiveHeadersStart": 51.854,
+                            "requestTime": 9858.674324,
+                            "sendEnd": 0.611,
+                            "sendStart": 0.288,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/index-a9b103e1fc.js"
+                    },
+                    "timestamp": 9858.951863,
+                    "type": "Script"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 22249,
+                    "encodedDataLength": 0,
+                    "requestId": "94048.3",
+                    "timestamp": 9858.951886
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 7972,
+                    "requestId": "94048.3",
+                    "timestamp": 9858.951965
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 8950,
+                    "requestId": "94048.3",
+                    "timestamp": 9858.727083
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasExtraInfo": true,
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "requestId": "94048.4",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 968,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "access-control-allow-origin": "*",
+                            "age": "78665",
+                            "cache-control": "s-maxage=86400, max-age=86400",
+                            "content-length": "580",
+                            "content-type": "text/javascript",
+                            "date": "Tue, 21 Apr 2026 06:13:43 GMT",
+                            "etag": "\"244-64df1c7836c80\"",
+                            "expires": "Tue, 20 Apr 2027 08:11:37 GMT",
+                            "last-modified": "Thu, 26 Mar 2026 18:44:50 GMT",
+                            "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                            "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                            "server": "ATS/9.2.13",
+                            "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                            "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                            "x-cache": "cp3069 hit, cp3069 hit/60783",
+                            "x-cache-status": "hit-front",
+                            "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                            "x-request-id": "60154ef3-ee7c-46e7-8bb6-fcff3ae5b188"
+                        },
+                        "mimeType": "text/javascript",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[2a02:ec80:300:ed1a::1]",
+                        "remotePort": 443,
+                        "responseTime": 1776830687534.527,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E7",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.m.mediawiki.org",
+                                "*.m.wikibooks.org",
+                                "*.m.wikidata.org",
+                                "*.m.wikimedia.org",
+                                "*.m.wikinews.org",
+                                "*.m.wikipedia.org",
+                                "*.m.wikiquote.org",
+                                "*.m.wikisource.org",
+                                "*.m.wikiversity.org",
+                                "*.m.wikivoyage.org",
+                                "*.m.wiktionary.org",
+                                "*.mediawiki.org",
+                                "*.planet.wikimedia.org",
+                                "*.wikibooks.org",
+                                "*.wikidata.org",
+                                "*.wikifunctions.org",
+                                "*.wikimedia.org",
+                                "*.wikimediafoundation.org",
+                                "*.wikinews.org",
+                                "*.wikipedia.org",
+                                "*.wikiquote.org",
+                                "*.wikisource.org",
+                                "*.wikiversity.org",
+                                "*.wikivoyage.org",
+                                "*.wiktionary.org",
+                                "*.wmfusercontent.org",
+                                "mediawiki.org",
+                                "w.wiki",
+                                "wikibooks.org",
+                                "wikidata.org",
+                                "wikifunctions.org",
+                                "wikimedia.org",
+                                "wikimediafoundation.org",
+                                "wikinews.org",
+                                "wikipedia.org",
+                                "wikiquote.org",
+                                "wikisource.org",
+                                "wikiversity.org",
+                                "wikivoyage.org",
+                                "wiktionary.org",
+                                "wmfusercontent.org"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "*.wikipedia.org",
+                            "validFrom": 1775595150,
+                            "validTo": 1783371149
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 50.313,
+                            "receiveHeadersStart": 50.223,
+                            "requestTime": 9858.677008,
+                            "sendEnd": 0.407,
+                            "sendStart": 0.199,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/gt-ie9-507b16b6be.js"
+                    },
+                    "timestamp": 9858.957634,
+                    "type": "Script"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 580,
+                    "encodedDataLength": 0,
+                    "requestId": "94048.4",
+                    "timestamp": 9858.957666
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 589,
+                    "requestId": "94048.4",
+                    "timestamp": 9858.957743
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 1557,
+                    "requestId": "94048.4",
+                    "timestamp": 9858.728932
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Page.domContentEventFired",
+                "params": {
+                    "timestamp": 9858.966247
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Page.loadEventFired",
+                "params": {
+                    "timestamp": 9858.97082
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Page.frameStoppedLoading",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSent",
+                "params": {
+                    "documentURL": "https://www.wikipedia.org/",
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasUserGesture": false,
+                    "initiator": {
+                        "type": "other"
+                    },
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "redirectHasExtraInfo": false,
+                    "request": {
+                        "headers": {
+                            "Referer": "https://www.wikipedia.org/",
+                            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+                            "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Linux\""
+                        },
+                        "initialPriority": "High",
+                        "isSameSite": true,
+                        "method": "GET",
+                        "mixedContentType": "none",
+                        "referrerPolicy": "strict-origin-when-cross-origin",
+                        "url": "https://www.wikipedia.org/static/favicon/wikipedia.ico"
+                    },
+                    "requestId": "94048.11",
+                    "timestamp": 9858.980937,
+                    "type": "Other",
+                    "wallTime": 1776830687.788238
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.requestWillBeSentExtraInfo",
+                "params": {
+                    "associatedCookies": [
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1779642843.468395,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 26,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1779642843.46854,
+                                "httpOnly": true,
+                                "name": "WMF-Last-Access-Global",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": false,
+                                "size": 33,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "22-Apr-2026"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": -1,
+                                "httpOnly": false,
+                                "name": "GeoIP",
+                                "path": "/",
+                                "priority": "Medium",
+                                "secure": true,
+                                "session": true,
+                                "size": 37,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "GB:ENG:Leytonstone:51.57:0.01:v4"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": "www.wikipedia.org",
+                                "expires": 1776834287.468581,
+                                "httpOnly": false,
+                                "name": "NetworkProbeLimit",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 22,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "0.001"
+                            },
+                            "exemptionReason": "None"
+                        },
+                        {
+                            "blockedReasons": [],
+                            "cookie": {
+                                "domain": ".wikipedia.org",
+                                "expires": 1808429563.539789,
+                                "httpOnly": true,
+                                "name": "WMF-Uniq",
+                                "path": "/",
+                                "priority": "Medium",
+                                "sameSite": "None",
+                                "secure": true,
+                                "session": false,
+                                "size": 72,
+                                "sourcePort": 443,
+                                "sourceScheme": "Secure",
+                                "value": "uvvf7VPuA122G8qv3UUBEQNKAAEBAFvd0EUdA_9PA9Iyj4UfLeakyoUrt9Wwa913"
+                            },
+                            "exemptionReason": "None"
+                        }
+                    ],
+                    "clientSecurityState": {
+                        "initiatorIPAddressSpace": "Public",
+                        "initiatorIsSecureContext": true,
+                        "localNetworkAccessRequestPolicy": "PermissionBlock"
+                    },
+                    "connectTiming": {
+                        "requestTime": 9858.981641
+                    },
+                    "headers": {
+                        ":authority": "www.wikipedia.org",
+                        ":method": "GET",
+                        ":path": "/static/favicon/wikipedia.ico",
+                        ":scheme": "https",
+                        "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+                        "accept-encoding": "gzip, deflate, br, zstd",
+                        "accept-language": "en-US,en;q=0.9",
+                        "cookie": "WMF-Last-Access=22-Apr-2026; WMF-Last-Access-Global=22-Apr-2026; GeoIP=GB:ENG:Leytonstone:51.57:0.01:v4; NetworkProbeLimit=0.001; WMF-Uniq=uvvf7VPuA122G8qv3UUBEQNKAAEBAFvd0EUdA_9PA9Iyj4UfLeakyoUrt9Wwa913",
+                        "priority": "u=1, i",
+                        "referer": "https://www.wikipedia.org/",
+                        "sec-ch-ua": "\"Chromium\";v=\"147\", \"Not.A/Brand\";v=\"8\"",
+                        "sec-ch-ua-mobile": "?0",
+                        "sec-ch-ua-platform": "\"Linux\"",
+                        "sec-fetch-dest": "image",
+                        "sec-fetch-mode": "no-cors",
+                        "sec-fetch-site": "same-origin",
+                        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+                    },
+                    "requestId": "94048.11",
+                    "siteHasCookieInOtherPartition": false
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceivedExtraInfo",
+                "params": {
+                    "blockedCookies": [],
+                    "cookiePartitionKey": {
+                        "hasCrossSiteAncestor": false,
+                        "topLevelSite": "https://wikipedia.org"
+                    },
+                    "cookiePartitionKeyOpaque": false,
+                    "exemptedCookies": [],
+                    "headers": {
+                        "accept-ranges": "bytes",
+                        "access-control-allow-origin": "*",
+                        "age": "59263",
+                        "cache-control": "max-age=31536000",
+                        "content-encoding": "gzip",
+                        "content-length": "1035",
+                        "content-type": "image/vnd.microsoft.icon",
+                        "date": "Tue, 21 Apr 2026 11:37:05 GMT",
+                        "etag": "W/\"aae-64df1c7742a40\"",
+                        "expires": "Wed, 21 Apr 2027 11:37:05 GMT",
+                        "last-modified": "Thu, 26 Mar 2026 18:44:49 GMT",
+                        "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                        "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                        "server": "ATS/9.2.13",
+                        "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                        "x-cache": "cp3069 miss, cp3069 hit/1756542",
+                        "x-cache-status": "hit-front",
+                        "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                        "x-request-id": "6871ec57-4039-47b0-b4de-c66c2bca832a"
+                    },
+                    "requestId": "94048.11",
+                    "resourceIPAddressSpace": "Public",
+                    "statusCode": 200
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.responseReceived",
+                "params": {
+                    "frameId": "7AB62F57670E2DCABD08A1C93B85EFB6",
+                    "hasExtraInfo": true,
+                    "loaderId": "1C7EB72714423142B00AB52A66621725",
+                    "requestId": "94048.11",
+                    "response": {
+                        "alternateProtocolUsage": "unspecifiedReason",
+                        "charset": "",
+                        "connectionId": 94,
+                        "connectionReused": true,
+                        "encodedDataLength": 803,
+                        "fromDiskCache": false,
+                        "fromPrefetchCache": false,
+                        "fromServiceWorker": false,
+                        "headers": {
+                            "accept-ranges": "bytes",
+                            "access-control-allow-origin": "*",
+                            "age": "59263",
+                            "cache-control": "max-age=31536000",
+                            "content-encoding": "gzip",
+                            "content-length": "1035",
+                            "content-type": "image/vnd.microsoft.icon",
+                            "date": "Tue, 21 Apr 2026 11:37:05 GMT",
+                            "etag": "W/\"aae-64df1c7742a40\"",
+                            "expires": "Wed, 21 Apr 2027 11:37:05 GMT",
+                            "last-modified": "Thu, 26 Mar 2026 18:44:49 GMT",
+                            "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+                            "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+                            "server": "ATS/9.2.13",
+                            "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp3069\"",
+                            "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+                            "x-cache": "cp3069 miss, cp3069 hit/1756542",
+                            "x-cache-status": "hit-front",
+                            "x-client-ip": "2a04:4a43:87df:fdff:50af:c635:1a3a:9b98",
+                            "x-request-id": "6871ec57-4039-47b0-b4de-c66c2bca832a"
+                        },
+                        "mimeType": "image/vnd.microsoft.icon",
+                        "protocol": "h2",
+                        "remoteIPAddress": "[2a02:ec80:300:ed1a::1]",
+                        "remotePort": 443,
+                        "responseTime": 1776830687832.461,
+                        "securityDetails": {
+                            "certificateId": 0,
+                            "certificateTransparencyCompliance": "unknown",
+                            "cipher": "AES_128_GCM",
+                            "encryptedClientHello": false,
+                            "issuer": "E7",
+                            "keyExchange": "",
+                            "keyExchangeGroup": "X25519MLKEM768",
+                            "protocol": "TLS 1.3",
+                            "sanList": [
+                                "*.m.mediawiki.org",
+                                "*.m.wikibooks.org",
+                                "*.m.wikidata.org",
+                                "*.m.wikimedia.org",
+                                "*.m.wikinews.org",
+                                "*.m.wikipedia.org",
+                                "*.m.wikiquote.org",
+                                "*.m.wikisource.org",
+                                "*.m.wikiversity.org",
+                                "*.m.wikivoyage.org",
+                                "*.m.wiktionary.org",
+                                "*.mediawiki.org",
+                                "*.planet.wikimedia.org",
+                                "*.wikibooks.org",
+                                "*.wikidata.org",
+                                "*.wikifunctions.org",
+                                "*.wikimedia.org",
+                                "*.wikimediafoundation.org",
+                                "*.wikinews.org",
+                                "*.wikipedia.org",
+                                "*.wikiquote.org",
+                                "*.wikisource.org",
+                                "*.wikiversity.org",
+                                "*.wikivoyage.org",
+                                "*.wiktionary.org",
+                                "*.wmfusercontent.org",
+                                "mediawiki.org",
+                                "w.wiki",
+                                "wikibooks.org",
+                                "wikidata.org",
+                                "wikifunctions.org",
+                                "wikimedia.org",
+                                "wikimediafoundation.org",
+                                "wikinews.org",
+                                "wikipedia.org",
+                                "wikiquote.org",
+                                "wikisource.org",
+                                "wikiversity.org",
+                                "wikivoyage.org",
+                                "wiktionary.org",
+                                "wmfusercontent.org"
+                            ],
+                            "serverSignatureAlgorithm": 1027,
+                            "signedCertificateTimestampList": [],
+                            "subjectName": "*.wikipedia.org",
+                            "validFrom": 1775595150,
+                            "validTo": 1783371149
+                        },
+                        "securityState": "secure",
+                        "status": 200,
+                        "statusText": "",
+                        "timing": {
+                            "connectEnd": -1,
+                            "connectStart": -1,
+                            "dnsEnd": -1,
+                            "dnsStart": -1,
+                            "proxyEnd": -1,
+                            "proxyStart": -1,
+                            "pushEnd": 0,
+                            "pushStart": 0,
+                            "receiveHeadersEnd": 43.677,
+                            "receiveHeadersStart": 43.499,
+                            "requestTime": 9858.981641,
+                            "sendEnd": 0.909,
+                            "sendStart": 0.54,
+                            "sslEnd": -1,
+                            "sslStart": -1,
+                            "workerFetchStart": -1,
+                            "workerReady": -1,
+                            "workerRespondWithSettled": -1,
+                            "workerStart": -1
+                        },
+                        "url": "https://www.wikipedia.org/static/favicon/wikipedia.ico"
+                    },
+                    "timestamp": 9859.026816,
+                    "type": "Other"
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 2734,
+                    "encodedDataLength": 0,
+                    "requestId": "94048.11",
+                    "timestamp": 9859.027191
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.dataReceived",
+                "params": {
+                    "dataLength": 0,
+                    "encodedDataLength": 1044,
+                    "requestId": "94048.11",
+                    "timestamp": 9859.028267
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        },
+        {
+            "message": {
+                "method": "Network.loadingFinished",
+                "params": {
+                    "encodedDataLength": 1847,
+                    "requestId": "94048.11",
+                    "timestamp": 9859.026738
+                }
+            },
+            "webview": "7AB62F57670E2DCABD08A1C93B85EFB6"
+        }
+    ]
+}

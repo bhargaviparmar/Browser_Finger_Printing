@@ -1,0 +1,48 @@
+{
+    "drift_experiment": "early_batch_train_late_batch_test",
+    "train_size": 9,
+    "test_size": 9,
+    "train_time_min": "2026-04-22 03:36:51.048895+00:00",
+    "train_time_max": "2026-04-22 03:51:56.711079+00:00",
+    "test_time_min": "2026-04-22 03:52:05.553248+00:00",
+    "test_time_max": "2026-04-22 04:05:15.345217+00:00",
+    "accuracy": 1.0,
+    "roc_auc": 1.0,
+    "classification_report": {
+        "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+        },
+        "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 9.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 9.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            6,
+            0
+        ],
+        [
+            0,
+            3
+        ]
+    ]
+}

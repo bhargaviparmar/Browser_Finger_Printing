@@ -1,0 +1,24 @@
+feature,importance
+network_event_count,0.251389164605236
+script_response_count,0.10729115646258507
+page_title_Wikipedia,0.07351318800247375
+page_title_Canvas Fingerprinting - BrowserLeaks,0.06753350597814885
+url_https://browserleaks.com/canvas,0.06558693052978769
+url_https://example.com/,0.05643920841063699
+page_title_Cover Your Tracks,0.05313068181818183
+page_title_Example Domain,0.05251266749123893
+page_title_Welcome to Python.org,0.05135564058956915
+page_title_WebGL Browser Report - WebGL Fingerprinting - BrowserLeaks,0.04876447124304268
+url_https://coveryourtracks.eff.org/,0.04600300968872398
+url_https://www.python.org/,0.04510252525252526
+url_https://browserleaks.com/webgl,0.042972180993609575
+url_https://www.wikipedia.org/,0.03840566893424037
+hardware_concurrency,0.0
+touch_points,0.0
+mime_types_length,0.0
+plugins_length,0.0
+screen_height,0.0
+screen_width,0.0
+device_memory,0.0
+webdriver_flag,0.0
+language_en-US,0.0
